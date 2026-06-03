@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практикалық жұмыстар - Жеткіншек жасында қарым-қатынас мәдениеті</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">ПсихоКеңес</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="theory.html">Теория</a></li>
+                <li><a href="trainings.html">Тренингтер</a></li>
+                <li><a href="practical.html" class="active">Практика</a></li>
+                <li><a href="interactive.html">Интерактив</a></li>
+                <li><a href="resources.html">Ресурстар</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Практикалық жұмыстар</h1>
+            <p class="page-subtitle">Талдау, зерттеулер, жобалар және практикалық тапсырмалар</p>
+        </div>
+    </section>
+
+    <!-- Practical Works -->
+    <section class="practical-works">
+        <div class="container">
+
+            <!-- Work 1 -->
+            <div class="practical-card" id="work1">
+                <div class="practical-header">
+                    <div class="practical-number">01</div>
+                    <h2>Қарым-қатынас стилін талдау</h2>
+                    <div class="practical-meta">
+                        <span class="badge">Талдау</span>
+                        <span class="badge">2-3 сағат</span>
+                        <span class="badge">Жеке жұмыс</span>
+                    </div>
+                </div>
+                <div class="practical-body">
+                    <div class="practical-description">
+                        <h3>Мақсаты:</h3>
+                        <p>Өзіңнің қарым-қатынас стилін анықтау, оның артықшылықтары мен кемшіліктерін талдау, даму бағыттарын белгілеу.</p>
+
+                        <h3>Тапсырмалар:</h3>
+                        <div class="tasks-list">
+                            <div class="task-item">
+                                <div class="task-number">1</div>
+                                <div class="task-content">
+                                    <h4>Өзін-өзі талдау</h4>
+                                    <p>Келесі сұрақтарға жауап бер:</p>
+                                    <ul>
+                                        <li>Конфликт кезінде сен не істейсің? (қашасың, шабуылдайсың, компромисс жасайсың, бейтарапсың)</li>
+                                        <li>Сенің достарың сені қалай сипаттайды?</li>
+                                        <li>Сен жаңа адамдармен тез танысасың ба?</li>
+                                        <li>Сенің пікіріңді айтқанда қиындықтар бар ма?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">2</div>
+                                <div class="task-content">
+                                    <h4>Қарым-қатынас стилін анықтау тесті</h4>
+                                    <p>Төмендегі сценарийлерді оқып, өзіңнің жүріс-тұрысыңды анықта:</p>
+                                    <div class="scenario-box">
+                                        <p><strong>Сценарий 1:</strong> Досың сенің заттарыңды рұқсатсыз алған. Сен не істейсің?</p>
+                                        <p><strong>Сценарий 2:</strong> Сыныптастарың сені бір іске қысым жасап жатыр. Сен не істейсің?</p>
+                                        <p><strong>Сценарий 3:</strong> Мұғалім сенің жұмысыңды сынады. Сен не істейсің?</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">3</div>
+                                <div class="task-content">
+                                    <h4>Талдау және қорытынды</h4>
+                                    <p>Өзіңнің қарым-қатынас стилін талда:</p>
+                                    <ul>
+                                        <li>Сенің басым стилің қандай? (пассивті, агрессивті, бейтарап, бітімгершіл)</li>
+                                        <li>Осы стиліңнің артықшылықтары мен кемшіліктері қандай?</li>
+                                        <li>Қай дағдыларды дамытқың келеді?</li>
+                                        <li>Даму жоспарын құру</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="practical-actions">
+                        <button class="btn btn-primary submit-work" data-work="1">Жұмысты жіберу</button>
+                        <div class="work-status">
+                            <span class="status-label">Күйі:</span>
+                            <span class="status-value" id="status-work1">Басталмады</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work 2 -->
+            <div class="practical-card" id="work2">
+                <div class="practical-header">
+                    <div class="practical-number">02</div>
+                    <h2>Ментальды денсаулық мониторингі</h2>
+                    <div class="practical-meta">
+                        <span class="badge">Зерттеу</span>
+                        <span class="badge">1 апта</span>
+                        <span class="badge">Күнделікті</span>
+                    </div>
+                </div>
+                <div class="practical-body">
+                    <div class="practical-description">
+                        <h3>Мақсаты:</h3>
+                        <p>Бір апта бойы өзінің ментальды денсаулығын бақылау, эмоцияларды тіркеу, стресс факторларын анықтау.</p>
+
+                        <h3>Тапсырмалар:</h3>
+                        <div class="tasks-list">
+                            <div class="task-item">
+                                <div class="task-number">1</div>
+                                <div class="task-content">
+                                    <h4>Эмоциялар күнделігі</h4>
+                                    <p>Бір апта бойы күн сайын төмендегі кестені толтыр:</p>
+                                    <div class="table-container">
+                                        <table class="emotion-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Күн</th>
+                                                    <th>Таңертеңгі эмоция</th>
+                                                    <th>Күндізгі эмоция</th>
+                                                    <th>Кешкі эмоция</th>
+                                                    <th>Стресс деңгейі (1-10)</th>
+                                                    <th>Не себеп болды?</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td>Дүйсенбі</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td>Сейсенбі</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td>Сәрсенбі</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td>Бейсенбі</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td>Жұма</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td>Сенбі</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td>Жексенбі</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">2</div>
+                                <div class="task-content">
+                                    <h4>Талдау</h4>
+                                    <p>Апта соңында талдау жаса:</p>
+                                    <ul>
+                                        <li>Қай күндері стресс деңгейі жоғары болды?</li>
+                                        <li>Қай эмоциялар жиі кездесті?</li>
+                                        <li>Стресс себептерінің негізгі түрлері қандай?</li>
+                                        <li>Өзіңді қалай сезіндің?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">3</div>
+                                <div class="task-content">
+                                    <h4>Қорытынды</h4>
+                                    <p>Өзіңнің ментальды денсаулығыңды жақсарту жоспарын құрастыру:</p>
+                                    <ul>
+                                        <li>3 позитивті әдетті дамыту</li>
+                                        <li>Стресс басқару техникаларын қолдану</li>
+                                        <li>Күнделікті релаксация уақытын бөлу</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="practical-actions">
+                        <button class="btn btn-primary submit-work" data-work="2">Жұмысты жіберу</button>
+                        <div class="work-status">
+                            <span class="status-label">Күйі:</span>
+                            <span class="status-value" id="status-work2">Басталмады</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work 3 -->
+            <div class="practical-card" id="work3">
+                <div class="practical-header">
+                    <div class="practical-number">03</div>
+                    <h2>Эмоцияларды тану жаттығулары</h2>
+                    <div class="practical-meta">
+                        <span class="badge">Жаттығу</span>
+                        <span class="badge">3-4 сағат</span>
+                        <span class="badge">Топтық</span>
+                    </div>
+                </div>
+                <div class="practical-body">
+                    <div class="practical-description">
+                        <h3>Мақсаты:</h3>
+                        <p>Эмоцияларды тану және сипаттау дағдыларын дамыту, эмоцияларды басқару техникаларын үйрену.</p>
+
+                        <h3>Тапсырмалар:</h3>
+                        <div class="tasks-list">
+                            <div class="task-item">
+                                <div class="task-number">1</div>
+                                <div class="task-content">
+                                    <h4>Эмоциялар карточкалары</h4>
+                                    <p>Келесі эмоцияларды сипатта:</p>
+                                    <div class="emotion-cards">
+                                        <div class="emotion-card-item">
+                                            <div class="emotion-emoji">😊</div>
+                                            <div class="emotion-name">Қуаныш</div>
+                                            <div class="emotion-desc">Бұл эмоцияны қалай сипаттайсың? Қашан сезінесің?</div>
+                                        </div>
+                                        <div class="emotion-card-item">
+                                            <div class="emotion-emoji">😢</div>
+                                            <div class="emotion-name">Қайғы</div>
+                                            <div class="emotion-desc">Бұл эмоцияны қалай сипаттайсың? Қашан сезінесің?</div>
+                                        </div>
+                                        <div class="emotion-card-item">
+                                            <div class="emotion-emoji">😠</div>
+                                            <div class="emotion-name">Ашу</div>
+                                            <div class="emotion-desc">Бұл эмоцияны қалай сипаттайсың? Қашан сезінесің?</div>
+                                        </div>
+                                        <div class="emotion-card-item">
+                                            <div class="emotion-emoji">😨</div>
+                                            <div class="emotion-name">Қорқыныш</div>
+                                            <div class="emotion-desc">Бұл эмоцияны қалай сипаттайсың? Қашан сезінесің?</div>
+                                        </div>
+                                        <div class="emotion-card-item">
+                                            <div class="emotion-emoji">😍</div>
+                                            <div class="emotion-name">Махаббат</div>
+                                            <div class="emotion-desc">Бұл эмоцияны қалай сипаттайсың? Қашан сезінесің?</div>
+                                        </div>
+                                        <div class="emotion-card-item">
+                                            <div class="emotion-emoji">😔</div>
+                                            <div class="emotion-name">Өкініш</div>
+                                            <div class="emotion-desc">Бұл эмоцияны қалай сипаттайсың? Қашан сезінесің?</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">2</div>
+                                <div class="task-content">
+                                    <h4>Эмоцияларды басқару техникалары</h4>
+                                    <p>Төмендегі техникаларды практикала:</p>
+                                    <ul>
+                                        <li><strong>4-7-8 тыныс алу:</strong> 4 секунд ішке, 7 секунд ұстау, 8 секунд сыртқа</li>
+                                        <li><strong>5-4-3-2-1 техникасы:</strong> 5 нәрсені көру, 4 нәрсені есту, 3 нәрсені сезіну, 2 нәрсені иісі, 1 нәрсені дәмі</li>
+                                        <li><strong>Позитивті ойлау:</strong> Негативті ойды позитивтіге ауыстыру</li>
+                                        <li><strong>Жазу:</strong> Эмоцияларды жазу арқылы шығару</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">3</div>
+                                <div class="task-content">
+                                    <h4>Рөлдік ойын</h4>
+                                    <p>Топпен бірге рөлдік ойын ойна:</p>
+                                    <div class="scenario-box">
+                                        <p><strong>Сценарий:</strong> Досың сенің құпияңды басқа адамға айтып қойған. Сен не істейсің?</p>
+                                        <p><strong>Рөлдер:</strong> Сен, досың, үшінші адам</p>
+                                        <p><strong>Мақсат:</strong> Эмоцияларды басқару, конструктивті қарым-қатынас</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="practical-actions">
+                        <button class="btn btn-primary submit-work" data-work="3">Жұмысты жіберу</button>
+                        <div class="work-status">
+                            <span class="status-label">Күйі:</span>
+                            <span class="status-value" id="status-work3">Басталмады</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work 4 -->
+            <div class="practical-card" id="work4">
+                <div class="practical-header">
+                    <div class="practical-number">04</div>
+                    <h2>Конфликтті шешу сценарийлері</h2>
+                    <div class="practical-meta">
+                        <span class="badge">Сценарий</span>
+                        <span class="badge">4-5 сағат</span>
+                        <span class="badge">Топтық</span>
+                    </div>
+                </div>
+                <div class="practical-body">
+                    <div class="practical-description">
+                        <h3>Мақсаты:</h3>
+                        <p>Конфликтті шешу дағдыларын практикалау, бітімгершілік стратегияларын қолдану.</p>
+
+                        <h3>Тапсырмалар:</h3>
+                        <div class="tasks-list">
+                            <div class="task-item">
+                                <div class="task-number">1</div>
+                                <div class="task-content">
+                                    <h4>Сценарий 1: Сыныптағы дау</h4>
+                                    <div class="scenario-box">
+                                        <p><strong>Жағдай:</strong> Екі оқушы бір партаның иелігіне дауласып жатыр. Бірі партаны өзі тазаладымын деп отыр, екіншісі бұрыннан осы жерде отырамын дейді.</p>
+                                        <p><strong>Тапсырма:</strong></p>
+                                        <ul>
+                                            <li>Конфликттің себептерін талда</li>
+                                            <li>Әрбір жақтың позициясын түсін</li>
+                                            <li>Win-win шешімін ұсын</li>
+                                            <li>Рөлдік ойын ойна</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">2</div>
+                                <div class="task-content">
+                                    <h4>Сценарий 2: Әлеуметтік желідегі қақтығыс</h4>
+                                    <div class="scenario-box">
+                                        <p><strong>Жағдай:</strong> Досың сенің суретіңді рұқсатсыз жариялап, сынап жатыр. Комментарийлерде сені мазақ етіп жатыр.</p>
+                                        <p><strong>Тапсырма:</strong></p>
+                                        <ul>
+                                            <li>Онлайн конфликттің ерекшеліктерін талда</li>
+                                            <li>Дұрыс шешім жолдарын табу</li>
+                                            <li>Кибербуллингтен қорғану стратегиялары</li>
+                                            <li>Рөлдік ойын ойна</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">3</div>
+                                <div class="task-content">
+                                    <h4>Сценарий 3: Отбасылық конфликт</h4>
+                                    <div class="scenario-box">
+                                        <p><strong>Жағдай:</strong> Ата-анаң сенің телефоныңды шектегенді қалайды, себебі сабақ үлгерімің төмендеп кеткен. Сен бұны әділетсіздік деп есептейсің.</p>
+                                        <p><strong>Тапсырма:</strong></p>
+                                        <ul>
+                                            <li>Екі жақтың да ұстанымын түсін</li>
+                                            <li>Компромисс табу</li>
+                                            <li>"Мен" хабарларын қолдану</li>
+                                            <li>Рөлдік ойын ойна</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="practical-actions">
+                        <button class="btn btn-primary submit-work" data-work="4">Жұмысты жіберу</button>
+                        <div class="work-status">
+                            <span class="status-label">Күйі:</span>
+                            <span class="status-value" id="status-work4">Басталмады</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work 5 -->
+            <div class="practical-card" id="work5">
+                <div class="practical-header">
+                    <div class="practical-number">05</div>
+                    <h2>Әлеуметтік желілердегі қарым-қатынас талдауы</h2>
+                    <div class="practical-meta">
+                        <span class="badge">Зерттеу</span>
+                        <span class="badge">1 апта</span>
+                        <span class="badge">Жеке жұмыс</span>
+                    </div>
+                </div>
+                <div class="practical-body">
+                    <div class="practical-description">
+                        <h3>Мақсаты:</h3>
+                        <p>Әлеуметтік желілердегі қарым-қатынасты талдау, оның ментальды денсаулыққа әсерін зерттеу.</p>
+
+                        <h3>Тапсырмалар:</h3>
+                        <div class="tasks-list">
+                            <div class="task-item">
+                                <div class="task-number">1</div>
+                                <div class="task-content">
+                                    <h4>Әлеуметтік желілерді талдау</h4>
+                                    <p>Бір апта бойы өзіңнің әлеуметтік желілердегі қарым-қатынасыңды бақыла:</p>
+                                    <ul>
+                                        <li>Қай платформаларды қолданасың? (Instagram, TikTok, WhatsApp, т.б.)</li>
+                                        <li>Күніне қанша уақыт өткізесің?</li>
+                                        <li>Қандай контентті көресің?</li>
+                                        <li>Кімдермен сөйлесесің?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">2</div>
+                                <div class="task-content">
+                                    <h4>Эмоцияларды тіркеу</h4>
+                                    <p>Әлеуметтік желілерді қолданғанда өзіңді қалай сезінесің?</p>
+                                    <div class="table-container">
+                                        <table class="emotion-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Уақыт</th>
+                                                    <th>Платформа</th>
+                                                    <th>Іс-әрекет</th>
+                                                    <th>Эмоция</th>
+                                                    <th>Стресс деңгейі</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                                                <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="task-item">
+                                <div class="task-number">3</div>
+                                <div class="task-content">
+                                    <h4>Талдау және қорытынды</h4>
+                                    <p>Талдау жаса:</p>
+                                    <ul>
+                                        <li>Әлеуметтік желілер сенің ментальды денсаулығыңа қалай әсер етеді?</li>
+                                        <li>Қай жағдайларда позитивті/негативті әсер етеді?</li>
+                                        <li>Қандай өзгерістер енгізгің келеді?</li>
+                                        <li>Диджитал гигиена жоспарын құру</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="practical-actions">
+                        <button class="btn btn-primary submit-work" data-work="5">Жұмысты жіберу</button>
+                        <div class="work-status">
+                            <span class="status-label">Күйі:</span>
+                            <span class="status-value" id="status-work5">Басталмады</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🧠</span>
+                    <span class="logo-text">ПсихоКеңес</span>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Басты бет</a>
+                    <a href="theory.html">Теория</a>
+                    <a href="trainings.html">Тренингтер</a>
+                    <a href="practical.html">Практика</a>
+                    <a href="interactive.html">Интерактив</a>
+                    <a href="resources.html">Ресурстар</a>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2026 ПсихоКеңес. Барлық құқықтар қорғалған.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

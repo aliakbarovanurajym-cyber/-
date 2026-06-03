@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренинг 4: Сенімді қарым-қатынас</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/training.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">ПсихоКеңес</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="theory.html">Теория</a></li>
+                <li><a href="trainings.html" class="active">Тренингтер</a></li>
+                <li><a href="practical.html">Практика</a></li>
+                <li><a href="interactive.html">Интерактив</a></li>
+                <li><a href="resources.html">Ресурстар</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="training-page">
+        <div class="training-sidebar">
+            <div class="training-info-card">
+                <div class="training-icon-large">🤝</div>
+                <h2>Сенімді қарым-қатынас</h2>
+                <p>6 сабақ • 1.5 апта</p>
+                <div class="progress-ring">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                        <circle class="progress-bar" id="sidebar-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <div class="progress-text" id="sidebar-percent">0%</div>
+                </div>
+            </div>
+            <div class="lessons-nav">
+                <div class="lesson-nav-item active" data-lesson="1">
+                    <span class="nav-num">1</span>
+                    <span class="nav-title">Сенім деген не?</span>
+                    <span class="nav-status">🟡</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="2">
+                    <span class="nav-num">2</span>
+                    <span class="nav-title">Адалдық</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="3">
+                    <span class="nav-num">3</span>
+                    <span class="nav-title">Ашықтық</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="4">
+                    <span class="nav-num">4</span>
+                    <span class="nav-title">Уәдеге тұру</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="5">
+                    <span class="nav-num">5</span>
+                    <span class="nav-title">Сенімді қалпына келтіру</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="6">
+                    <span class="nav-num">6</span>
+                    <span class="nav-title">Практика</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="training-main">
+            <!-- Lesson 1 -->
+            <div class="lesson-content active" data-lesson="1">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 1/6</span>
+                    <h1>Сенім деген не?</h1>
+                    <p class="lesson-desc">Сенім анықтамасы, түрлері, маңыздылығы, сенімсіздік себептері</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Сенім деген не екенін түсіну, сенімнің маңыздылығын бағалау.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Сенім — бұл адамның сөзіне, іс-әрекетіне, ниетіне сенуі. Сенімсіздік қарым-қатынасты бұзады.</p>
+                        <div class="trust-elements">
+                            <div class="trust-card">
+                                <div class="trust-icon">🤝</div>
+                                <h4>Сенім</h4>
+                                <ul>
+                                    <li>Адалдық</li>
+                                    <li>Ашықтық</li>
+                                    <li>Уәдеге тұру</li>
+                                </ul>
+                            </div>
+                            <div class="trust-card">
+                                <div class="trust-icon">💔</div>
+                                <h4>Сенімсіздік</h4>
+                                <ul>
+                                    <li>Өтірік</li>
+                                    <li>Құпияны ашу</li>
+                                    <li>Уәдеден тайу</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Мен кімге сенемін?"</h3>
+                        <div class="exercise-box">
+                            <p>Өміріңдегі адамдарды тізімде:</p>
+                            <div class="trust-list">
+                                <div class="trust-person">
+                                    <input type="text" class="trust-input" placeholder="Аты">
+                                    <select class="trust-level">
+                                        <option value="">Сенім деңгейі</option>
+                                        <option value="high">🔒 Жоғары</option>
+                                        <option value="medium">🔓 Орташа</option>
+                                        <option value="low">🔐 Төмен</option>
+                                    </select>
+                                    <input type="text" class="trust-reason" placeholder="Неге?">
+                                </div>
+                                <div class="trust-person">
+                                    <input type="text" class="trust-input" placeholder="Аты">
+                                    <select class="trust-level">
+                                        <option value="">Сенім деңгейі</option>
+                                        <option value="high">🔒 Жоғары</option>
+                                        <option value="medium">🔓 Орташа</option>
+                                        <option value="low">🔐 Төмен</option>
+                                    </select>
+                                    <input type="text" class="trust-reason" placeholder="Неге?">
+                                </div>
+                                <div class="trust-person">
+                                    <input type="text" class="trust-input" placeholder="Аты">
+                                    <select class="trust-level">
+                                        <option value="">Сенім деңгейі</option>
+                                        <option value="high">🔒 Жоғары</option>
+                                        <option value="medium">🔓 Орташа</option>
+                                        <option value="low">🔐 Төмен</option>
+                                    </select>
+                                    <input type="text" class="trust-reason" placeholder="Неге?">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Сенім элементтері" ойыны:</strong></p>
+                            <div class="trust-elements-game">
+                                <div class="te-item">
+                                    <p class="te-action">Досыңа құпияңды айту</p>
+                                    <div class="te-choices">
+                                        <button class="te-btn" data-correct="true">✅ Сенімділік</button>
+                                        <button class="te-btn" data-correct="false">❌ Сенімсіздік</button>
+                                    </div>
+                                </div>
+                                <div class="te-item">
+                                    <p class="te-action">Уәде беріп, орындамау</p>
+                                    <div class="te-choices">
+                                        <button class="te-btn" data-correct="false">✅ Сенімділік</button>
+                                        <button class="te-btn" data-correct="true">❌ Сенімсіздік</button>
+                                    </div>
+                                </div>
+                                <div class="te-item">
+                                    <p class="te-action">Өзіндік ойларыңды бөлісу</p>
+                                    <div class="te-choices">
+                                        <button class="te-btn" data-correct="true">✅ Сенімділік</button>
+                                        <button class="te-btn" data-correct="false">❌ Сенімсіздік</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="te-score" id="te-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" disabled>← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="1">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="2">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 2 -->
+            <div class="lesson-content" data-lesson="2">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 2/6</span>
+                    <h1>Адалдық</h1>
+                    <p class="lesson-desc">Адалдық принциптері, өтірік пен шындық, адал қарым-қатынас</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Адалдықтың маңыздылығын түсіну, өтірік пен шындықты ажырату.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Адалдық — бұл шындықты айту, өтірік айтпау. Бірақ шындықты айту — бұл барлық нәрсені айту деген сөз емес.</p>
+                        <div class="honesty-types">
+                            <div class="hon-card">
+                                <h4>🟢 Жасыл өтірік</h4>
+                                <p>Басқа адамды қорғау үшін</p>
+                                <p class="example">"Сенің жаңа шаш үлгің керемет!" (шаш ұнамаса да)</p>
+                            </div>
+                            <div class="hon-card">
+                                <h4>🟡 Сары өтірік</h4>
+                                <p>Өзіңді қорғау үшін</p>
+                                <p class="example">"Мен үй тапсырмасын жасадым, бірақ үйде ұмытып кеттім"</p>
+                            </div>
+                            <div class="hon-card">
+                                <h4>🔴 Қызыл өтірік</h4>
+                                <p>Басқа адамды алдау үшін</p>
+                                <p class="example">"Мен сенің құпияңды ешкімге айтпадым" (айтқанда)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Шындықты айту"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі жағдайларда не істейсің?</p>
+                            <div class="honesty-scenarios">
+                                <div class="hon-scen">
+                                    <p><strong>1.</strong> Досың сенің пікіріңді сұрады, бірақ сен оның жұмысын ұнамайды.</p>
+                                    <textarea class="answer-input" placeholder="Мен айтар едім..." rows="3"></textarea>
+                                </div>
+                                <div class="hon-scen">
+                                    <p><strong>2.</strong> Сен ата-анаңа шындықты айтқың келмейді, бірақ өтірік айтқың да келмейді.</p>
+                                    <textarea class="answer-input" placeholder="Мен..." rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Өтірік түрін тап" ойыны:</strong></p>
+                            <div class="lie-type-game">
+                                <div class="lt-item">
+                                    <p class="lt-scenario">"Сенің жаңа киімің керемет!" (ішінде ұнамайды)</p>
+                                    <div class="lt-choices">
+                                        <button class="lt-btn" data-correct="true">🟢 Жасыл өтірік</button>
+                                        <button class="lt-btn" data-correct="false">🟡 Сары өтірік</button>
+                                        <button class="lt-btn" data-correct="false">🔴 Қызыл өтірік</button>
+                                    </div>
+                                </div>
+                                <div class="lt-item">
+                                    <p class="lt-scenario">"Мен сенің құпияңды айтпадым" (бірақ айтқан)</p>
+                                    <div class="lt-choices">
+                                        <button class="lt-btn" data-correct="false">🟢 Жасыл өтірік</button>
+                                        <button class="lt-btn" data-correct="false">🟡 Сары өтірік</button>
+                                        <button class="lt-btn" data-correct="true">🔴 Қызыл өтірік</button>
+                                    </div>
+                                </div>
+                                <div class="lt-item">
+                                    <p class="lt-scenario">"Мен үй тапсырмасын жасадым, бірақ үйде ұмытып кеттім"</p>
+                                    <div class="lt-choices">
+                                        <button class="lt-btn" data-correct="false">🟢 Жасыл өтірік</button>
+                                        <button class="lt-btn" data-correct="true">🟡 Сары өтірік</button>
+                                        <button class="lt-btn" data-correct="false">🔴 Қызыл өтірік</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lt-score" id="lt-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="1">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="2">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="3">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 3 -->
+            <div class="lesson-content" data-lesson="3">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 3/6</span>
+                    <h1>Ашықтық</h1>
+                    <p class="lesson-desc">Ашық қарым-қатынас, құпияны сақтау, шекараларды қою</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Ашықтық пен құпиялылық тепе-теңдігін табу, шекараларды қоюды үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Ашықтық — бұл өз ойларыңды, сезімдеріңді бөлісу. Бірақ бұл барлық нәрсені айту деген сөз емес. Шекараларды сақтау маңызды.</p>
+                        <div class="boundaries-chart">
+                            <div class="bound-box">
+                                <h4>🔒 Құпия (Жеке)</h4>
+                                <p>Барлық адамнан жасыру керек</p>
+                                <p class="example">Парольдар, жеке мәліметтер</p>
+                            </div>
+                            <div class="bound-box">
+                                <h4>🔓 Жартылай ашық</h4>
+                                <p>Тек сенімді адамдармен бөлісу</p>
+                                <p class="example">Құпиялар, қорқыныштар</p>
+                            </div>
+                            <div class="bound-box">
+                                <h4>🔓 Ашық</h4>
+                                <p>Барлығымен бөлісуге болады</p>
+                                <p class="example">Қызығушылықтар, пікірлер</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің шекараларым"</h3>
+                        <div class="exercise-box">
+                            <p>Өзің үшін шекараларды анықта:</p>
+                            <div class="boundary-exercise">
+                                <div class="bound-item">
+                                    <p><strong>Мен бөлісемін:</strong></p>
+                                    <textarea class="answer-input" placeholder="Мысал: Менің хоббилерім, пікірлерім..." rows="3"></textarea>
+                                </div>
+                                <div class="bound-item">
+                                    <p><strong>Мен тек сенімді адамдармен бөлісемін:</strong></p>
+                                    <textarea class="answer-input" placeholder="Мысал: Менің қорқыныштарым, армандарым..." rows="3"></textarea>
+                                </div>
+                                <div class="bound-item">
+                                    <p><strong>Мен бөліспеймін:</strong></p>
+                                    <textarea class="answer-input" placeholder="Мысал: Парольдар, отбасылық құпиялар..." rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Шекараны тап" ойыны:</strong></p>
+                            <div class="boundary-game">
+                                <div class="bnd-item">
+                                    <p class="bnd-info">Сенің телефон паролың</p>
+                                    <div class="bnd-choices">
+                                        <button class="bnd-btn" data-correct="false">🔓 Ашық</button>
+                                        <button class="bnd-btn" data-correct="false">🔓 Жартылай ашық</button>
+                                        <button class="bnd-btn" data-correct="true">🔒 Құпия</button>
+                                    </div>
+                                </div>
+                                <div class="bnd-item">
+                                    <p class="bnd-info">Сенің сүйікті музыкаң</p>
+                                    <div class="bnd-choices">
+                                        <button class="bnd-btn" data-correct="true">🔓 Ашық</button>
+                                        <button class="bnd-btn" data-correct="false">🔓 Жартылай ашық</button>
+                                        <button class="bnd-btn" data-correct="false">🔒 Құпия</button>
+                                    </div>
+                                </div>
+                                <div class="bnd-item">
+                                    <p class="bnd-info">Сенің отбасылық мәселелерің</p>
+                                    <div class="bnd-choices">
+                                        <button class="bnd-btn" data-correct="false">🔓 Ашық</button>
+                                        <button class="bnd-btn" data-correct="true">🔓 Жартылай ашық</button>
+                                        <button class="bnd-btn" data-correct="false">🔒 Құпия</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bnd-score" id="bnd-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="2">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="3">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="4">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 4 -->
+            <div class="lesson-content" data-lesson="4">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 4/6</span>
+                    <h1>Уәдеге тұру</h1>
+                    <p class="lesson-desc">Уәде беру, уәдеге тұру, сенімділікке жету</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Уәде беруді дұрыс істеу, уәдеге тұруды үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Уәде — бұл берілген сөз. Уәдеге тұру — бұл сенімділікке жетудің ең маңызды жолы.</p>
+                        <div class="promise-rules">
+                            <div class="rule-card">
+                                <h4>🤔 Уәде бермес бұрын</h4>
+                                <ul>
+                                    <li>Мүмкін бе?</li>
+                                    <li>Уақыт бар ма?</li>
+                                    <li>Шын қалайсың ба?</li>
+                                </ul>
+                            </div>
+                            <div class="rule-card">
+                                <h4>✅ Уәде бергенде</h4>
+                                <ul>
+                                    <li>Нақты бол</li>
+                                    <li>Мерзімді айт</li>
+                                    <li>Жазып ал</li>
+                                </ul>
+                            </div>
+                            <div class="rule-card">
+                                <h4>❌ Уәдені бұзғанда</h4>
+                                <ul>
+                                    <li>Мүмкіндігінше ерте айт</li>
+                                    <li>Кешірім сұра</li>
+                                    <li>Басқа шешім ұсын</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Уәде картасы"</h3>
+                        <div class="exercise-box">
+                            <p>Бір апта бойы берген уәделеріңді бақыла:</p>
+                            <table class="emotion-table">
+                                <thead>
+                                    <tr>
+                                        <th>Күн</th>
+                                        <th>Уәде</th>
+                                        <th>Орындадым ба?</th>
+                                        <th>Не істедім?</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Дүйсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Сейсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Сәрсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Бейсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Жұма</td><td></td><td></td><td></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Уәде тексеру" ойыны:</strong></p>
+                            <div class="promise-check-game">
+                                <div class="pcg-item">
+                                    <p class="pcg-promise">"Мен ертең саған көмектесемін" (бірақ білесің бос емессің)</p>
+                                    <div class="pcg-choices">
+                                        <button class="pcg-btn" data-correct="false">Уәде беру</button>
+                                        <button class="pcg-btn" data-correct="true">"Мен қазір бос емеспін, бірақ сенбіге қалайсың ба?"</button>
+                                    </div>
+                                </div>
+                                <div class="pcg-item">
+                                    <p class="pcg-promise">"Мен сенің туған күніңе міндетті түрде келемін"</p>
+                                    <div class="pcg-choices">
+                                        <button class="pcg-btn" data-correct="true">Уәде беру (егер уақыт бар болса)</button>
+                                        <button class="pcg-btn" data-correct="false">"Көреміз" (бұл уәде емес)</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pcg-score" id="pcg-score">Дұрыс: 0/2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="3">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="4">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="5">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 5 -->
+            <div class="lesson-content" data-lesson="5">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 5/6</span>
+                    <h1>Сенімді қалпына келтіру</h1>
+                    <p class="lesson-desc">Сенімді бұзу, қалпына келтіру процесі, кешіру</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Сенімді қалпына келтіру жолдарын үйрену, кешіру процесін түсіну.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Сенімді қалпына келтіру — бұл уақытты, күш-жігерді, адалдықты қажет ететін процесс.</p>
+                        <div class="trust-rebuild">
+                            <div class="rebuild-step">
+                                <div class="rebuild-num">1</div>
+                                <h4>Мойындау</h4>
+                                <p>Не істегеніңді мойындау</p>
+                            </div>
+                            <div class="rebuild-step">
+                                <div class="rebuild-num">2</div>
+                                <h4>Кешірім сұрау</h4>
+                                <p>Шын жүректен кешірім сұрау</p>
+                            </div>
+                            <div class="rebuild-step">
+                                <div class="rebuild-num">3</div>
+                                <h4>Түзету</h4>
+                                <p>Қателікті түзетуге тырысу</p>
+                            </div>
+                            <div class="rebuild-step">
+                                <div class="rebuild-num">4</div>
+                                <h4>Уақыт</h4>
+                                <p>Сенімді қалпына келтіру уақыт алады</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Сенімді қалпына келтіру жоспары"</h3>
+                        <div class="exercise-box">
+                            <p>Егер сен сенімді бұзсаң, не істер едің?</p>
+                            <div class="rebuild-plan">
+                                <div class="rp-step">
+                                    <h4>1. Мойындау</h4>
+                                    <textarea class="answer-input" placeholder="Мен... істедім" rows="2"></textarea>
+                                </div>
+                                <div class="rp-step">
+                                    <h4>2. Кешірім сұрау</h4>
+                                    <textarea class="answer-input" placeholder="Кешір, мен..." rows="2"></textarea>
+                                </div>
+                                <div class="rp-step">
+                                    <h4>3. Түзету</h4>
+                                    <textarea class="answer-input" placeholder="Келесіде мен..." rows="2"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Сенімді қалпына келтіру қадамдары" ойыны:</strong></p>
+                            <div class="rebuild-game">
+                                <div class="rg-item">
+                                    <p class="rg-scenario">Сен досыңның құпиясын айтып қойдың</p>
+                                    <div class="rg-steps">
+                                        <div class="rg-step" data-order="1">
+                                            <button class="rg-btn">"Мен сенің құпияңды айтып қойдым"</button>
+                                        </div>
+                                        <div class="rg-step" data-order="2">
+                                            <button class="rg-btn">"Кешір, мен сенің сеніміңді бұздым"</button>
+                                        </div>
+                                        <div class="rg-step" data-order="3">
+                                            <button class="rg-btn">"Келесіде мұндай болмайды, мен құпияларыңды сақтаймын"</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rg-score" id="rg-score"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="4">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="5">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="6">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 6 -->
+            <div class="lesson-content" data-lesson="6">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 6/6</span>
+                    <h1>Практика</h1>
+                    <p class="lesson-desc">Рөлдік ойындар, сенімді қарым-қатынас жаттығулары</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎉 Құттықтаймыз!</h3>
+                        <div class="congrats-box">
+                            <div class="congrats-icon">🏆</div>
+                            <h2>Сен "Сенімді қарым-қатынас" тренингін аяқтадың!</h2>
+                            <p>Сен сенімділік, адалдық, ашықтық, уәдеге тұруды үйрендің.</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📋 Не үйрендік?</h3>
+                        <div class="summary-checklist">
+                            <div class="check-item"><span class="check-icon">✅</span><span>Сенімнің маңыздылығын білемін</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Адал бола аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Шекараларды қоя аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Уәдеге тұра аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Сенімді қалпына келтіре аламын</span></div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🏆 Бейдж</h3>
+                        <div class="badge-earned">
+                            <div class="badge-icon-large">🤝</div>
+                            <h4>"Дос" бейджі иеленілді!</h4>
+                            <p>Сен енді сенімді доссың!</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🚀 Келесі қадам</h3>
+                        <div class="next-steps">
+                            <a href="training5.html" class="btn btn-primary btn-large">
+                                <span class="btn-icon">👥</span>
+                                "Әлеуметтік дағдылар" тренингіне өту
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="5">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="6">✓ Тренингті аяқтау</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/training.js"></script>
+    <script>
+        // Training 4 specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            initTrustElementsGame();
+            initLieTypeGame();
+            initBoundaryGame();
+            initPromiseCheckGame();
+            initRebuildGame();
+        });
+
+        function initTrustElementsGame() {
+            const game = document.querySelector('.trust-elements-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.te-item');
+            const scoreElement = document.getElementById('te-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.te-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initLieTypeGame() {
+            const game = document.querySelector('.lie-type-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.lt-item');
+            const scoreElement = document.getElementById('lt-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.lt-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initBoundaryGame() {
+            const game = document.querySelector('.boundary-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.bnd-item');
+            const scoreElement = document.getElementById('bnd-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.bnd-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initPromiseCheckGame() {
+            const game = document.querySelector('.promise-check-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.pcg-item');
+            const scoreElement = document.getElementById('pcg-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.pcg-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initRebuildGame() {
+            const game = document.querySelector('.rebuild-game');
+            if (!game) return;
+
+            const steps = game.querySelectorAll('.rg-step');
+            const scoreElement = document.getElementById('rg-score');
+            let currentOrder = 1;
+            let correctCount = 0;
+
+            steps.forEach(step => {
+                const btn = step.querySelector('.rg-btn');
+
+                btn.addEventListener('click', function() {
+                    const stepOrder = parseInt(step.getAttribute('data-order'));
+
+                    if (stepOrder === currentOrder) {
+                        step.style.background = 'rgba(76, 175, 80, 0.2)';
+                        btn.disabled = true;
+                        currentOrder++;
+                        correctCount++;
+
+                        if (correctCount === steps.length) {
+                            if (scoreElement) {
+                                scoreElement.textContent = '🎉 Керемет! Барлық қадамдар дұрыс!';
+                                scoreElement.style.color = 'var(--primary)';
+                            }
+                        }
+                    } else {
+                        step.style.background = 'rgba(233, 30, 99, 0.2)';
+                        setTimeout(() => {
+                            step.style.background = '';
+                        }, 1000);
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>

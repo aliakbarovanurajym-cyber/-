@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренинг 2: Активті тыңдау</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/training.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">ПсихоКеңес</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="theory.html">Теория</a></li>
+                <li><a href="trainings.html" class="active">Тренингтер</a></li>
+                <li><a href="practical.html">Практика</a></li>
+                <li><a href="interactive.html">Интерактив</a></li>
+                <li><a href="resources.html">Ресурстар</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="training-page">
+        <div class="training-sidebar">
+            <div class="training-info-card">
+                <div class="training-icon-large">👂</div>
+                <h2>Активті тыңдау</h2>
+                <p>6 сабақ • 1.5 апта</p>
+                <div class="progress-ring">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                        <circle class="progress-bar" id="sidebar-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <div class="progress-text" id="sidebar-percent">0%</div>
+                </div>
+            </div>
+            <div class="lessons-nav">
+                <div class="lesson-nav-item active" data-lesson="1">
+                    <span class="nav-num">1</span>
+                    <span class="nav-title">Тыңдау өнері</span>
+                    <span class="nav-status">🟡</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="2">
+                    <span class="nav-num">2</span>
+                    <span class="nav-title">Көз қарысы</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="3">
+                    <span class="nav-num">3</span>
+                    <span class="nav-title">Эмпатия</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="4">
+                    <span class="nav-num">4</span>
+                    <span class="nav-title">Түсінуді растау</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="5">
+                    <span class="nav-num">5</span>
+                    <span class="nav-title">Кері байланыс</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="6">
+                    <span class="nav-num">6</span>
+                    <span class="nav-title">Практика</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="training-main">
+            <!-- Lesson 1 -->
+            <div class="lesson-content active" data-lesson="1">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 1/6</span>
+                    <h1>Тыңдау өнері</h1>
+                    <p class="lesson-desc">Активті тыңдау анықтамасы, тыңдау түрлері, кедергілер</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Активті тыңдау деген не екенін түсіну, тыңдау түрлерін ажырату, тыңдау кедергілерін анықтау.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Активті тыңдау — бұл сөйлеушіні толық түсінуге бағытталған тыңдау. Бұл тек есту емес, түсіну процесі.</p>
+                        <div class="listening-types">
+                            <div class="type-card">
+                                <h4>👂 Пассивті тыңдау</h4>
+                                <p>Дыбыстарды есту, бірақ мазмұнын түсінбеу</p>
+                                <p class="example">Мысал: Музыка тыңдау кезінде басқа ойлар</p>
+                            </div>
+                            <div class="type-card">
+                                <h4>👤 Активті тыңдау</h4>
+                                <p>Сөйлеушінің сөзін, тонын, эмоциясын түсіну</p>
+                                <p class="example">Мысал: Досыңмен маңызды сөйлесу</p>
+                            </div>
+                            <div class="type-card">
+                                <h4>🎯 Көрнекі тыңдау</h4>
+                                <p>Сөзбен қатар дене тілін, мимиканы бақылау</p>
+                                <p class="example">Мысал: Мұғалімнің сабағын тыңдау</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🚧 Тыңдау кедергілері</h3>
+                        <div class="barriers-list">
+                            <div class="barrier-item">
+                                <span class="barrier-icon">📱</span>
+                                <div class="barrier-content">
+                                    <h4>Гаджеттер</h4>
+                                    <p>Телефон, компьютер, ойындар</p>
+                                </div>
+                            </div>
+                            <div class="barrier-item">
+                                <span class="barrier-icon">💭</span>
+                                <div class="barrier-content">
+                                    <h4>Өз ойларың</h4>
+                                    <p>Жауап дайындау, сөйлеушіні бөліп көрсету</p>
+                                </div>
+                            </div>
+                            <div class="barrier-item">
+                                <span class="barrier-icon">😴</span>
+                                <div class="barrier-content">
+                                    <h4>Шаршау</h4>
+                                    <p>Концентрацияның төмендеуі</p>
+                                </div>
+                            </div>
+                            <div class="barrier-item">
+                                <span class="barrier-icon">🔊</span>
+                                <div class="barrier-content">
+                                    <h4>Шу</h4>
+                                    <p>Сыртқы дыбыстар, көп адам</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Мен қалай тыңдаймын?"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі жағдайларды оқып, қандай тыңдау түрін қолданатыныңды ата:</p>
+                            <div class="scenario-list">
+                                <div class="scenario-item">
+                                    <p><strong>1.</strong> Досың маңызды мәселе туралы айтып жатыр.</p>
+                                    <select class="answer-select">
+                                        <option value="">Таңда...</option>
+                                        <option value="passive">Пассивті</option>
+                                        <option value="active">Активті</option>
+                                        <option value="visual">Көрнекі</option>
+                                    </select>
+                                </div>
+                                <div class="scenario-item">
+                                    <p><strong>2.</strong> Мұғалім сабақты түсіндіріп жатыр.</p>
+                                    <select class="answer-select">
+                                        <option value="">Таңда...</option>
+                                        <option value="passive">Пассивті</option>
+                                        <option value="active">Активті</option>
+                                        <option value="visual">Көрнекі</option>
+                                    </select>
+                                </div>
+                                <div class="scenario-item">
+                                    <p><strong>3.</strong> Ата-анаң ұйға кешігіп қалғаныңды сұрап жатыр.</p>
+                                    <select class="answer-select">
+                                        <option value="">Таңда...</option>
+                                        <option value="passive">Пассивті</option>
+                                        <option value="active">Активті</option>
+                                        <option value="visual">Көрнекі</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Кедергі анықтау" ойыны:</strong> Қай кедергі бар екенін тап:</p>
+                            <div class="barrier-game">
+                                <div class="bg-item">
+                                    <p class="bg-scenario">"Мен телефонымды қарап отырып, досымның айтқанын естіп жатырмын"</p>
+                                    <div class="bg-choices">
+                                        <button class="bg-btn" data-correct="true">📱 Гаджеттер</button>
+                                        <button class="bg-btn" data-correct="false">😴 Шаршау</button>
+                                        <button class="bg-btn" data-correct="false">💭 Өз ойларым</button>
+                                    </div>
+                                </div>
+                                <div class="bg-item">
+                                    <p class="bg-scenario">"Мен досым айтып жатқанда, не жауап беретінімді ойлап отырмын"</p>
+                                    <div class="bg-choices">
+                                        <button class="bg-btn" data-correct="false">📱 Гаджеттер</button>
+                                        <button class="bg-btn" data-correct="true">💭 Өз ойларым</button>
+                                        <button class="bg-btn" data-correct="false">🔊 Шу</button>
+                                    </div>
+                                </div>
+                                <div class="bg-item">
+                                    <p class="bg-scenario">"Мен кафеде отырып, достарыммен сөйлесіп жатырмын, бірақ музыка қатты"</p>
+                                    <div class="bg-choices">
+                                        <button class="bg-btn" data-correct="false">😴 Шаршау</button>
+                                        <button class="bg-btn" data-correct="true">🔊 Шу</button>
+                                        <button class="bg-btn" data-correct="false">💭 Өз ойларым</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-score" id="bg-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" disabled>← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="1">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="2">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 2 -->
+            <div class="lesson-content" data-lesson="2">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 2/6</span>
+                    <h1>Көз қарысы</h1>
+                    <p class="lesson-desc">Көзбен байланыс, дене тілі, невербалды сигналдар</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Көз қарысының маңыздылығын түсіну, дене тілін оқу дағдыларын дамыту.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Невербалды қарым-қатынас — бұл сөзсіз ақпарат алмасу. Ол сөздік қарым-қатынастан да маңызды болуы мүмкін!</p>
+                        <div class="body-language-grid">
+                            <div class="bl-card">
+                                <div class="bl-icon">👁️</div>
+                                <h4>Көз қарысы</h4>
+                                <p>Көзге қарау — сенімділік, қызығушылық белгісі</p>
+                            </div>
+                            <div class="bl-card">
+                                <div class="bl-icon">😊</div>
+                                <h4>Мимика</h4>
+                                <p>Жымию — достық, ашу — қорқыныш</p>
+                            </div>
+                            <div class="bl-card">
+                                <div class="bl-icon">🙌</div>
+                                <h4>Қимылдар</h4>
+                                <p>Қол қимылдары — эмоцияларды күшейту</p>
+                            </div>
+                            <div class="bl-card">
+                                <div class="bl-icon">🧍</div>
+                                <h4>Поза</h4>
+                                <p>Тік тұру — сенімділік, бүгу — қорқыныш</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Дене тілін оқу"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі суреттерді (эмодзилерді) қарап, не сезінетінін ата:</p>
+                            <div class="body-read-grid">
+                                <div class="read-item">
+                                    <div class="read-emoji">😔🙍‍♂️</div>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="read-item">
+                                    <div class="read-emoji">😃🙌</div>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="read-item">
+                                    <div class="read-emoji">😤💪</div>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="read-item">
+                                    <div class="read-emoji">😨🙈</div>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Көз қарысы жаттығуы" ойыны:</strong></p>
+                            <div class="eye-contact-game">
+                                <div class="ec-instruction">
+                                    <p>👇 Төмендегі батырмаларды басып, көз қарысы уақытын өлше:</p>
+                                </div>
+                                <div class="ec-timer">
+                                    <div class="ec-face">👁️</div>
+                                    <div class="ec-time" id="ec-time">0:00</div>
+                                    <div class="ec-controls">
+                                        <button class="btn btn-primary" id="ec-start">Бастау</button>
+                                        <button class="btn btn-secondary" id="ec-stop" disabled>Тоқтату</button>
+                                    </div>
+                                    <p class="ec-hint">Мақсат: 3-5 секунд көзге қарау</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="1">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="2">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="3">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 3 -->
+            <div class="lesson-content" data-lesson="3">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 3/6</span>
+                    <h1>Эмпатия</h1>
+                    <p class="lesson-desc">Басқа адамның сезімін түсіну, өз орнына қою техникасы</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Эмпатия деген не екенін түсіну, басқа адамның орнына қоюды үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Эмпатия — бұл басқа адамның сезімін, ойын, қажеттілігін түсіну қабілеті. Симпатиядан (жай ғана жақсы көруден) өзгеше.</p>
+                        <div class="empathy-vs-sympathy">
+                            <div class="evs-card">
+                                <h4>💙 Симпатия</h4>
+                                <p>"Мен сені жақсы көремін"</p>
+                                <p>"Мен сені қолдаймын"</p>
+                                <p class="evs-desc">Жақсы көру, қолдау көрсету</p>
+                            </div>
+                            <div class="evs-card">
+                                <h4>🤝 Эмпатия</h4>
+                                <p>"Мен сенің орныңда болсам, не сезінер едім"</p>
+                                <p>"Сенің қиын екеніңді түсінемін"</p>
+                                <p class="evs-desc">Түсіну, орнына қою</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Өз орныма қоямын"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі жағдайларды оқы және досыңның не сезінетінін жаз:</p>
+                            <div class="empathy-scenarios">
+                                <div class="emp-item">
+                                    <p><strong>Сценарий 1:</strong> Досың экзаменнен нашар баға алды.</p>
+                                    <p class="emp-question">Ол не сезініп жатыр?</p>
+                                    <textarea class="answer-input" placeholder="Менің ойымша, ол..." rows="3"></textarea>
+                                </div>
+                                <div class="emp-item">
+                                    <p><strong>Сценарий 2:</strong> Досың жаңа мектепке көшіп, ешкімді танымайды.</p>
+                                    <p class="emp-question">Ол не сезініп жатыр?</p>
+                                    <textarea class="answer-input" placeholder="Менің ойымша, ол..." rows="3"></textarea>
+                                </div>
+                                <div class="emp-item">
+                                    <p><strong>Сценарий 3:</strong> Досың сенің туған күніңді ұмытып кетті.</p>
+                                    <p class="emp-question">Сен не сезінесің?</p>
+                                    <textarea class="answer-input" placeholder="Мен..." rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Эмпатия vs Симпатия" ойыны:</strong></p>
+                            <div class="empathy-game">
+                                <div class="eg-item">
+                                    <p class="eg-situation">Досың: "Мен бүгін өте шаршап жатырмын"</p>
+                                    <div class="eg-choices">
+                                        <button class="eg-btn" data-type="sympathy">"Мен де шаршаймын кейде"</button>
+                                        <button class="eg-btn" data-type="empathy">"Сенің шаршап жатқаныңды түсінемін. Демалуың керек"</button>
+                                    </div>
+                                    <div class="eg-feedback"></div>
+                                </div>
+                                <div class="eg-item">
+                                    <p class="eg-situation">Досың: "Менің ата-анам ұрысқанын естідім"</p>
+                                    <div class="eg-choices">
+                                        <button class="eg-btn" data-type="empathy">"Бұл сен үшін қиын болуы керек. Мен қасыңдамын"</button>
+                                        <button class="eg-btn" data-type="sympathy">"Менің ата-анам да ұрысады"</button>
+                                    </div>
+                                    <div class="eg-feedback"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="2">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="3">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="4">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 4 -->
+            <div class="lesson-content" data-lesson="4">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 4/6</span>
+                    <h1>Түсінуді растау</h1>
+                    <p class="lesson-desc">Парафраз, рефлексия, ашық сұрақтар қою</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Түсінуді растау техникаларын үйрену: парафраз, рефлексия, ашық сұрақтар.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Түсінуді растау — бұл сөйлеушінің айтқанын дұрыс түсінгеніңді көрсету.</p>
+                        <div class="techniques-list">
+                            <div class="tech-card">
+                                <h4>🔄 Парафраз</h4>
+                                <p>Өз сөзіңмен қайта айту</p>
+                                <p class="example">"Демек, сен айтып отырғаның..."</p>
+                            </div>
+                            <div class="tech-card">
+                                <h4>🪞 Рефлексия</h4>
+                                <p>Эмоциясын көрсету</p>
+                                <p class="example">"Сен қазір ашуланған сияқтысың..."</p>
+                            </div>
+                            <div class="tech-card">
+                                <h4>❓ Ашық сұрақтар</h4>
+                                <p>Толық жауап беруге мәжбүрлейтін сұрақтар</p>
+                                <p class="example">"Қалай?", "Неге?", "Не үшін?"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Парафраз жасау"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі сөйлемдерді өз сөзіңмен қайта айт:</p>
+                            <div class="paraphrase-list">
+                                <div class="par-item">
+                                    <p class="par-original">"Мен бүгін мектепке барғым келмей жатыр"</p>
+                                    <p class="par-hint">💡 Парафраз: "Демек, сен бүгін мектепке баруды қаламайсың..."</p>
+                                    <textarea class="answer-input" placeholder="Өз сөзіңмен жаз..." rows="2"></textarea>
+                                </div>
+                                <div class="par-item">
+                                    <p class="par-original">"Менің достарым маған көңіл бөлмейді"</p>
+                                    <p class="par-hint">💡 Парафраз: "Демек, сен достарыңның сені елемейтінін сезініп жатырсың..."</p>
+                                    <textarea class="answer-input" placeholder="Өз сөзіңмен жаз..." rows="2"></textarea>
+                                </div>
+                                <div class="par-item">
+                                    <p class="par-original">"Мен үлгерімімді жақсартқым келеді"</p>
+                                    <p class="par-hint">💡 Парафраз: "Демек, сен оқуыңды жақсартуды мақсат етіп отырсың..."</p>
+                                    <textarea class="answer-input" placeholder="Өз сөзіңмен жаз..." rows="2"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Ашық сұрақтар" ойыны:</strong> Жабық сұрақты ашық сұраққа айналдыр:</p>
+                            <div class="question-game">
+                                <div class="qg-item">
+                                    <p class="qg-closed">"Сен қуаныштысың ба?" (Жабық)</p>
+                                    <div class="qg-arrow">↓</div>
+                                    <div class="qg-open-options">
+                                        <button class="qg-btn" data-correct="true">"Сен неге қуаныштысың?"</button>
+                                        <button class="qg-btn" data-correct="false">"Сен қуанышты емессің бе?"</button>
+                                    </div>
+                                </div>
+                                <div class="qg-item">
+                                    <p class="qg-closed">"Сен бұл жұмысты істедің бе?" (Жабық)</p>
+                                    <div class="qg-arrow">↓</div>
+                                    <div class="qg-open-options">
+                                        <button class="qg-btn" data-correct="false">"Сен не істедің?"</button>
+                                        <button class="qg-btn" data-correct="true">"Бұл жұмысты қалай істедің?"</button>
+                                    </div>
+                                </div>
+                                <div class="qg-item">
+                                    <p class="qg-closed">"Сен мұнда келдің бе?" (Жабық)</p>
+                                    <div class="qg-arrow">↓</div>
+                                    <div class="qg-open-options">
+                                        <button class="qg-btn" data-correct="true">"Сен мұнда неге келдің?"</button>
+                                        <button class="qg-btn" data-correct="false">"Сен мұнда келмедің бе?"</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="qg-score" id="qg-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="3">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="4">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="5">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 5 -->
+            <div class="lesson-content" data-lesson="5">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 5/6</span>
+                    <h1>Кері байланыс</h1>
+                    <p class="lesson-desc">Конструктивті кері байланыс, мадақтау, түзету</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Конструктивті кері байланыс беру және алу дағдыларын үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Кері байланыс — бұл басқа адамның мінез-құлқына, жұмысына қатысты пікір. Ол мадақтау немесе түзету болуы мүмкін.</p>
+                        <div class="feedback-types">
+                            <div class="fb-type positive">
+                                <h4>👍 Мадақтау</h4>
+                                <ul>
+                                    <li>Нақты болуы керек</li>
+                                    <li>Уақытында берілуі керек</li>
+                                    <li>Шындыққа негізделуі керек</li>
+                                </ul>
+                                <p class="example">"Сенің бұл жобаңдағы талдауың керемет болды!"</p>
+                            </div>
+                            <div class="fb-type negative">
+                                <h4>🔧 Түзету</h4>
+                                <ul>
+                                    <li>"Мен" хабарларын қолдану</li>
+                                    <li>Айыптаудан аулақ болу</li>
+                                    <li>Шешім ұсыну</li>
+                                </ul>
+                                <p class="example">"Мен сенің уақытында келгеніңді қалаймын, себебі біз кешігіп қаламыз"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Кері байланыс беру"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі жағдайларға конструктивті кері байланыс бер:</p>
+                            <div class="feedback-scenarios">
+                                <div class="fb-scen">
+                                    <p><strong>1.</strong> Досың сенің көмегіңді сұрады, бірақ сен бос емессің.</p>
+                                    <p class="fb-task">"Мен" хабарын қолданып, жауап бер:</p>
+                                    <textarea class="answer-input" placeholder="Мен қазір бос емеспін, бірақ..." rows="3"></textarea>
+                                </div>
+                                <div class="fb-scen">
+                                    <p><strong>2.</strong> Сыныптастарың топтық жұмысты тең жасамады.</p>
+                                    <p class="fb-task">Конструктивті түзету бер:</p>
+                                    <textarea class="answer-input" placeholder="Мен сенің үлесіңді көріп жатырмын..." rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Мадақтау vs Түзету" ойыны:</strong></p>
+                            <div class="praise-correct-game">
+                                <div class="pc-item">
+                                    <p class="pc-situation">Досың сабақты жақсы түсіндіріп берді.</p>
+                                    <div class="pc-choices">
+                                        <button class="pc-btn" data-type="praise">"Рахмет, сен керемет түсіндірдің!"</button>
+                                        <button class="pc-btn" data-type="correct">"Сен бұны жақсырақ істеуің керек"</button>
+                                    </div>
+                                    <div class="pc-feedback"></div>
+                                </div>
+                                <div class="pc-item">
+                                    <p class="pc-situation">Досың әрқашан кешігіп келеді.</p>
+                                    <div class="pc-choices">
+                                        <button class="pc-btn" data-type="praise">"Сен кешігіп келгеніңді жақсы көремін"</button>
+                                        <button class="pc-btn" data-type="correct">"Мен сенің уақытында келгеніңді қалаймын"</button>
+                                    </div>
+                                    <div class="pc-feedback"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="4">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="5">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="6">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 6 -->
+            <div class="lesson-content" data-lesson="6">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 6/6</span>
+                    <h1>Практика</h1>
+                    <p class="lesson-desc">Рөлдік ойындар, тыңдау дағдыларын практикалау</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎉 Құттықтаймыз!</h3>
+                        <div class="congrats-box">
+                            <div class="congrats-icon">🏆</div>
+                            <h2>Сен "Активті тыңдау" тренингін аяқтадың!</h2>
+                            <p>Сен тыңдау өнерін, эмпатияны, кері байланыс беруді үйрендің.</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📋 Не үйрендік?</h3>
+                        <div class="summary-checklist">
+                            <div class="check-item"><span class="check-icon">✅</span><span>Активті тыңдауды білемін</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Дене тілін оқи аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Эмпатия жасай аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Парафраз жасай аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Кері байланыс бере аламын</span></div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎭 Рөлдік ойын</h3>
+                        <div class="exercise-box">
+                            <p>Досыңмен бірге рөлдік ойын ойна:</p>
+                            <div class="role-play">
+                                <div class="rp-scenario">
+                                    <h4>Сценарий: "Қиын күн"</h4>
+                                    <p><strong>Рөл А:</strong> Досыңа бүгінгі қиын күніңді айтып бер.</p>
+                                    <p><strong>Рөл Б:</strong> Активті тыңдау техникаларын қолдан:</p>
+                                    <ul>
+                                        <li>Көзге қарау</li>
+                                        <li>Парафраз жасау</li>
+                                        <li>Эмпатия көрсету</li>
+                                        <li>Ашық сұрақтар қою</li>
+                                    </ul>
+                                </div>
+                                <div class="rp-checklist">
+                                    <h4>✓ Тексеру тізімі:</h4>
+                                    <label><input type="checkbox"> Көзге қарадым</label>
+                                    <label><input type="checkbox"> Парафраз жасадым</label>
+                                    <label><input type="checkbox"> Эмпатия көрсеттім</label>
+                                    <label><input type="checkbox"> Ашық сұрақ қойдым</label>
+                                    <label><input type="checkbox"> Кері байланыс бердім</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🏆 Бейдж</h3>
+                        <div class="badge-earned">
+                            <div class="badge-icon-large">👂</div>
+                            <h4>"Тыңдаушы" бейджі иеленілді!</h4>
+                            <p>Сен енді жақсы тыңдаушысың!</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🚀 Келесі қадам</h3>
+                        <div class="next-steps">
+                            <a href="training3.html" class="btn btn-primary btn-large">
+                                <span class="btn-icon">⚖️</span>
+                                "Конфликтті шешу" тренингіне өту
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="5">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="6">✓ Тренингті аяқтау</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/training.js"></script>
+    <script>
+        // Training 2 specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            initBarrierGame();
+            initEyeContactGame();
+            initEmpathyGame();
+            initQuestionGame();
+            initPraiseCorrectGame();
+        });
+
+        function initBarrierGame() {
+            const game = document.querySelector('.barrier-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.bg-item');
+            const scoreElement = document.getElementById('bg-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.bg-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initEyeContactGame() {
+            const startBtn = document.getElementById('ec-start');
+            const stopBtn = document.getElementById('ec-stop');
+            const timeDisplay = document.getElementById('ec-time');
+
+            if (!startBtn) return;
+
+            let timer = null;
+            let seconds = 0;
+
+            startBtn.addEventListener('click', function() {
+                startBtn.disabled = true;
+                stopBtn.disabled = false;
+                seconds = 0;
+
+                timer = setInterval(() => {
+                    seconds++;
+                    const mins = Math.floor(seconds / 60);
+                    const secs = seconds % 60;
+                    timeDisplay.textContent = `${mins}:${secs.toString().padStart(2, '0')}`;
+                }, 1000);
+            });
+
+            stopBtn.addEventListener('click', function() {
+                clearInterval(timer);
+                startBtn.disabled = false;
+                stopBtn.disabled = true;
+
+                let message = '';
+                if (seconds >= 3 && seconds <= 5) {
+                    message = '🎉 Керемет! Бұл оптималды көз қарысы уақыты!';
+                } else if (seconds < 3) {
+                    message = '⏱️ Тағы аздап ұста. 3-5 секунд идеалды.';
+                } else {
+                    message = '👀 Өте ұзақ. Бұл ыңғайсыздық тудыруы мүмкін.';
+                }
+
+                setTimeout(() => alert(message), 100);
+            });
+        }
+
+        function initEmpathyGame() {
+            const games = document.querySelectorAll('.empathy-game');
+
+            games.forEach(game => {
+                const items = game.querySelectorAll('.eg-item');
+
+                items.forEach(item => {
+                    const buttons = item.querySelectorAll('.eg-btn');
+                    const feedback = item.querySelector('.eg-feedback');
+
+                    buttons.forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const type = this.getAttribute('data-type');
+
+                            buttons.forEach(b => b.disabled = true);
+
+                            if (feedback) {
+                                feedback.style.display = 'block';
+                                if (type === 'empathy') {
+                                    feedback.textContent = '✅ Дұрыс! Бұл эмпатия мысалы.';
+                                    feedback.style.color = 'var(--primary)';
+                                } else {
+                                    feedback.textContent = '❌ Бұл симпатия мысалы. Эмпатия — басқа адамның орнына қою.';
+                                    feedback.style.color = 'var(--accent)';
+                                }
+                            }
+                        });
+                    });
+                });
+            });
+        }
+
+        function initQuestionGame() {
+            const game = document.querySelector('.question-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.qg-item');
+            const scoreElement = document.getElementById('qg-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.qg-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initPraiseCorrectGame() {
+            const games = document.querySelectorAll('.praise-correct-game');
+
+            games.forEach(game => {
+                const items = game.querySelectorAll('.pc-item');
+
+                items.forEach(item => {
+                    const buttons = item.querySelectorAll('.pc-btn');
+                    const feedback = item.querySelector('.pc-feedback');
+
+                    buttons.forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const type = this.getAttribute('data-type');
+
+                            buttons.forEach(b => b.disabled = true);
+
+                            if (feedback) {
+                                feedback.style.display = 'block';
+                                if (type === 'praise') {
+                                    feedback.textContent = '✅ Дұрыс! Бұл мадақтау мысалы.';
+                                    feedback.style.color = 'var(--primary)';
+                                } else {
+                                    feedback.textContent = '✅ Дұрыс! Бұл түзету мысалы.';
+                                    feedback.style.color = 'var(--primary)';
+                                }
+                            }
+                        });
+                    });
+                });
+            });
+        }
+    </script>
+</body>
+</html>

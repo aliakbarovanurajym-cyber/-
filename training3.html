@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренинг 3: Конфликтті шешу</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/training.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">ПсихоКеңес</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="theory.html">Теория</a></li>
+                <li><a href="trainings.html" class="active">Тренингтер</a></li>
+                <li><a href="practical.html">Практика</a></li>
+                <li><a href="interactive.html">Интерактив</a></li>
+                <li><a href="resources.html">Ресурстар</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="training-page">
+        <div class="training-sidebar">
+            <div class="training-info-card">
+                <div class="training-icon-large">⚖️</div>
+                <h2>Конфликтті шешу</h2>
+                <p>7 сабақ • 2 апта</p>
+                <div class="progress-ring">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                        <circle class="progress-bar" id="sidebar-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <div class="progress-text" id="sidebar-percent">0%</div>
+                </div>
+            </div>
+            <div class="lessons-nav">
+                <div class="lesson-nav-item active" data-lesson="1">
+                    <span class="nav-num">1</span>
+                    <span class="nav-title">Конфликт деген не?</span>
+                    <span class="nav-status">🟡</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="2">
+                    <span class="nav-num">2</span>
+                    <span class="nav-title">Конфликт стилдері</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="3">
+                    <span class="nav-num">3</span>
+                    <span class="nav-title">Агрессияны басқару</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="4">
+                    <span class="nav-num">4</span>
+                    <span class="nav-title">Бітімгершілік</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="5">
+                    <span class="nav-num">5</span>
+                    <span class="nav-title">"Мен" хабарлары</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="6">
+                    <span class="nav-num">6</span>
+                    <span class="nav-title">Кешіру</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="7">
+                    <span class="nav-num">7</span>
+                    <span class="nav-title">Практикалық сценарийлер</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="training-main">
+            <!-- Lesson 1 -->
+            <div class="lesson-content active" data-lesson="1">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 1/7</span>
+                    <h1>Конфликт деген не?</h1>
+                    <p class="lesson-desc">Конфликт анықтамасы, түрлері, себептері, даму сатылары</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Конфликт деген не екенін түсіну, оның түрлері мен себептерін анықтау.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Конфликт — бұл екі немесе одан да көп адамдар арасындағы пікір қайшылығы. Конфликт әрқашан жаман емес — ол дамуға мүмкіндік береді.</p>
+                        <div class="conflict-types">
+                            <div class="conflict-card">
+                                <h4>😤 Мен-мін</h4>
+                                <p>Өзіңмен өзің (ішкі конфликт)</p>
+                                <p class="example">"Мен бұл істеуім керек пе, жоқ па?"</p>
+                            </div>
+                            <div class="conflict-card">
+                                <h4>👥 Мен-сіз</h4>
+                                <p>Екі адам арасында</p>
+                                <p class="example">"Досыңмен дау"</p>
+                            </div>
+                            <div class="conflict-card">
+                                <h4>👨‍👩‍👧‍👦 Мен-біз</h4>
+                                <p>Топ ішінде</p>
+                                <p class="example">"Сыныптағы топтық жұмыс"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📊 Конфликт даму сатылары</h3>
+                        <div class="stages-timeline">
+                            <div class="stage-item">
+                                <div class="stage-num">1</div>
+                                <div class="stage-content">
+                                    <h4>Алдын ала</h4>
+                                    <p>Қарсыластық сезімі, шиеленісу</p>
+                                </div>
+                            </div>
+                            <div class="stage-item">
+                                <div class="stage-num">2</div>
+                                <div class="stage-content">
+                                    <h4>Ашықтану</h4>
+                                    <p>Конфликттің басталуы, айқай, дау</p>
+                                </div>
+                            </div>
+                            <div class="stage-item">
+                                <div class="stage-num">3</div>
+                                <div class="stage-content">
+                                    <h4>Шиеленісу</h4>
+                                    <p>Қарсыластық күшеюі, оқшаулану</p>
+                                </div>
+                            </div>
+                            <div class="stage-item">
+                                <div class="stage-num">4</div>
+                                <div class="stage-content">
+                                    <h4>Шешу</h4>
+                                    <p>Компромисс, бітімгершілік</p>
+                                </div>
+                            </div>
+                            <div class="stage-item">
+                                <div class="stage-num">5</div>
+                                <div class="stage-content">
+                                    <h4>Қалпына келтіру</h4>
+                                    <p>Қарым-қатынасты жақсарту</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Конфликтті талдау"</h3>
+                        <div class="exercise-box">
+                            <p>Сенің өміріңдегі соңғы конфликтті есіңе түсір:</p>
+                            <div class="question-block">
+                                <label>1. Кіммен конфликт болды?</label>
+                                <input type="text" class="answer-input" placeholder="Жауап...">
+                            </div>
+                            <div class="question-block">
+                                <label>2. Неге конфликт болды?</label>
+                                <textarea class="answer-input" placeholder="Себебі..." rows="3"></textarea>
+                            </div>
+                            <div class="question-block">
+                                <label>3. Қай сатыда болды?</label>
+                                <select class="answer-select">
+                                    <option value="">Таңда...</option>
+                                    <option value="1">Алдын ала</option>
+                                    <option value="2">Ашықтану</option>
+                                    <option value="3">Шиеленісу</option>
+                                    <option value="4">Шешу</option>
+                                    <option value="5">Қалпына келтіру</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Конфликт түрін тап" ойыны:</strong></p>
+                            <div class="conflict-type-game">
+                                <div class="ct-item">
+                                    <p class="ct-scenario">"Мен бүгін киноға барғым келеді, бірақ үй тапсырмасы көп"</p>
+                                    <div class="ct-choices">
+                                        <button class="ct-btn" data-correct="true">😤 Мен-мін</button>
+                                        <button class="ct-btn" data-correct="false">👥 Мен-сіз</button>
+                                        <button class="ct-btn" data-correct="false">👨‍👩‍👧‍👦 Мен-біз</button>
+                                    </div>
+                                </div>
+                                <div class="ct-item">
+                                    <p class="ct-scenario">"Досым менің заттарымды рұқсатсыз алды"</p>
+                                    <div class="ct-choices">
+                                        <button class="ct-btn" data-correct="false">😤 Мен-мін</button>
+                                        <button class="ct-btn" data-correct="true">👥 Мен-сіз</button>
+                                        <button class="ct-btn" data-correct="false">👨‍👩‍👧‍👦 Мен-біз</button>
+                                    </div>
+                                </div>
+                                <div class="ct-item">
+                                    <p class="ct-scenario">"Сыныптастарым топтық жұмысты тең жасамайды"</p>
+                                    <div class="ct-choices">
+                                        <button class="ct-btn" data-correct="false">😤 Мен-мін</button>
+                                        <button class="ct-btn" data-correct="false">👥 Мен-сіз</button>
+                                        <button class="ct-btn" data-correct="true">👨‍👩‍👧‍👦 Мен-біз</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ct-score" id="ct-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" disabled>← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="1">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="2">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 2 -->
+            <div class="lesson-content" data-lesson="2">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 2/7</span>
+                    <h1>Конфликт стилдері</h1>
+                    <p class="lesson-desc">Бәсекелестік, ынтымақтастық, компромисс, бейтараптық, бейімделу</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Конфликт шешу стилдерін тану, өз стиліңді анықтау.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория: 5 конфликт стилі</h3>
+                        <div class="styles-grid">
+                            <div class="style-card compete">
+                                <div class="style-icon">🦈</div>
+                                <h4>Бәсекелестік (Акула)</h4>
+                                <p>"Мен жеңемін, сен жеңілесің"</p>
+                                <ul>
+                                    <li>Басқаруға тырысады</li>
+                                    <li>Өз мүддесін қорғайды</li>
+                                    <li>Қашан қолдану керек: Тез шешім керек болғанда</li>
+                                </ul>
+                            </div>
+                            <div class="style-card collaborate">
+                                <div class="style-icon">🦉</div>
+                                <h4>Ынтымақтастық (Үкі)</h4>
+                                <p>"Екеуіміз де жеңеміз"</p>
+                                <ul>
+                                    <li>Ортақ шешім іздейді</li>
+                                    <li>Екі жақтың да мүддесін ескереді</li>
+                                    <li>Қашан қолдану керек: Уақыт бар болғанда</li>
+                                </ul>
+                            </div>
+                            <div class="style-card compromise">
+                                <div class="style-icon">🦊</div>
+                                <h4>Компромисс (Түлкі)</h4>
+                                <p>"Екеуіміз де бір нәрсеге келісеміз"</p>
+                                <ul>
+                                    <li>Ортақ нүкте табу</li>
+                                    <li>Екі жақ та бір нәрседен бас тартады</li>
+                                    <li>Қашан қолдану керек: Уақыт шектеулі болғанда</li>
+                                </ul>
+                            </div>
+                            <div class="style-card avoid">
+                                <div class="style-icon">🐢</div>
+                                <h4>Бейтараптық (Тасбақа)</h4>
+                                <p>"Мен бұл мәселеден аулақ боламын"</p>
+                                <ul>
+                                    <li>Конфликттен қашу</li>
+                                    <li>Өз мүддесін де, басқаны да елемеу</li>
+                                    <li>Қашан қолдану керек: Мәселе маңызды емес болғанда</li>
+                                </ul>
+                            </div>
+                            <div class="style-card accommodate">
+                                <div class="style-icon">🐧</div>
+                                <h4>Бейімделу (Пингвин)</h4>
+                                <p>"Сен жең, мен жеңілейін"</p>
+                                <ul>
+                                    <li>Басқа жақтың мүддесін қояды</li>
+                                    <li>Өз мүддесін басу</li>
+                                    <li>Қашан қолдану керек: Қарым-қатынас маңызды болғанда</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің стилім"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі сұрақтарға жауап бер:</p>
+                            <div class="question-block">
+                                <label>1. Конфликт кезінде сен не істейсің?</label>
+                                <select class="answer-select">
+                                    <option value="">Таңда...</option>
+                                    <option value="compete">Айқайлап, өз пікірімді қорғаймын</option>
+                                    <option value="collaborate">Екеуіміз де жақсы шешім табуға тырысып</option>
+                                    <option value="compromise">Ортақ нүкте табуға тырысып</option>
+                                    <option value="avoid">Үндемей, кетіп қаламын</option>
+                                    <option value="accommodate">Ол не десе, соны істеймін</option>
+                                </select>
+                            </div>
+                            <div class="question-block">
+                                <label>2. Сенің басым стилің қандай?</label>
+                                <input type="text" class="answer-input" placeholder="Менің ойымша...">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Стильді тап" ойыны:</strong></p>
+                            <div class="style-game">
+                                <div class="sg-item">
+                                    <p class="sg-scenario">"Мен әрқашан дауласамын, себебі мен дұрыс екенімді білемін"</p>
+                                    <div class="sg-choices">
+                                        <button class="sg-btn" data-correct="true">🦈 Бәсекелестік</button>
+                                        <button class="sg-btn" data-correct="false">🐢 Бейтараптық</button>
+                                        <button class="sg-btn" data-correct="false">🐧 Бейімделу</button>
+                                    </div>
+                                </div>
+                                <div class="sg-item">
+                                    <p class="sg-scenario">"Мен ешқашан дауласқым келмейді, үндемей кетемін"</p>
+                                    <div class="sg-choices">
+                                        <button class="sg-btn" data-correct="false">🦉 Ынтымақтастық</button>
+                                        <button class="sg-btn" data-correct="true">🐢 Бейтараптық</button>
+                                        <button class="sg-btn" data-correct="false">🦊 Компромисс</button>
+                                    </div>
+                                </div>
+                                <div class="sg-item">
+                                    <p class="sg-scenario">"Мен екі жақтың да ұсынысын тыңдап, ең жақсысын табуға тырысып"</p>
+                                    <div class="sg-choices">
+                                        <button class="sg-btn" data-correct="false">🦈 Бәсекелестік</button>
+                                        <button class="sg-btn" data-correct="true">🦉 Ынтымақтастық</button>
+                                        <button class="sg-btn" data-correct="false">🐧 Бейімделу</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sg-score" id="sg-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="1">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="2">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="3">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 3 -->
+            <div class="lesson-content" data-lesson="3">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 3/7</span>
+                    <h1>Агрессияны басқару</h1>
+                    <p class="lesson-desc">Агрессия түрлері, себептері, басқару техникалары</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Агрессияны тану, оның себептерін түсіну, басқару техникаларын үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Агрессия — бұл шабуылдау, зиян келтіру мақсатындағы мінез-құлқ. Агрессия:</p>
+                        <div class="aggression-types">
+                            <div class="agr-card">
+                                <h4>😤 Ашық агрессия</h4>
+                                <p>Айқай, соққы, қорлау</p>
+                            </div>
+                            <div class="agr-card">
+                                <h4>😠 Жасырын агрессия</h4>
+                                <p>Мазақ ету, кек сақтау, сырт айналау</p>
+                            </div>
+                            <div class="agr-card">
+                                <h4>😔 Өзін-өзі агрессия</h4>
+                                <p>Өзін-өзі кінәлау, өзіне зиян келтіру</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🛡️ Агрессияны басқару стратегиялары</h3>
+                        <div class="strategies-list">
+                            <div class="strat-card">
+                                <h4>1. Тыныс алу</h4>
+                                <p>Ашу келгенде 10 рет терең тыныс алу</p>
+                            </div>
+                            <div class="strat-card">
+                                <h4>2. Сан секунд ереже</h4>
+                                <p>Жауап бермес бұрын 10 секунд күту</p>
+                            </div>
+                            <div class="strat-card">
+                                <h4>3. "Мен" хабарлары</h4>
+                                <p>"Мен ашуланамын", "Мен ренжідім"</p>
+                            </div>
+                            <div class="strat-card">
+                                <h4>4. Кету</h4>
+                                <p>Қиын жағдайдан уақытша кету</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Агрессия күндігі"</h3>
+                        <div class="exercise-box">
+                            <p>Бір апта бойы агрессияны бақылау кестесі:</p>
+                            <table class="emotion-table">
+                                <thead>
+                                    <tr>
+                                        <th>Күн</th>
+                                        <th>Агрессия себебі</th>
+                                        <th>Не істедім?</th>
+                                        <th>Қай іс дұрыс?</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Дүйсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Сейсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Сәрсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Бейсенбі</td><td></td><td></td><td></td></tr>
+                                    <tr><td>Жұма</td><td></td><td></td><td></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Агрессияны басқару" ойыны:</strong></p>
+                            <div class="aggression-game">
+                                <div class="ag-item">
+                                    <p class="ag-scenario">Біреу сенің алдыңда кемсітіп сөйледі</p>
+                                    <div class="ag-choices">
+                                        <button class="ag-btn" data-correct="false">Кері айқайлау</button>
+                                        <button class="ag-btn" data-correct="true">"Мен сенің сөздеріңе ренжідім. Сыпайы сөйлесейік"</button>
+                                        <button class="ag-btn" data-correct="false">Үндемей кету</button>
+                                    </div>
+                                </div>
+                                <div class="ag-item">
+                                    <p class="ag-scenario">Досың сенің құпияңды айтып қойды</p>
+                                    <div class="ag-choices">
+                                        <button class="ag-btn" data-correct="true">"Мен сенің мұны істегеніңе ренжідім. Бұл маған маңызды еді"</button>
+                                        <button class="ag-btn" data-correct="false">Барлық достарға шағымдану</button>
+                                        <button class="ag-btn" data-correct="false">Достықты үзу</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ag-score" id="ag-score">Дұрыс: 0/2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="2">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="3">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="4">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 4 -->
+            <div class="lesson-content" data-lesson="4">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 4/7</span>
+                    <h1>Бітімгершілік</h1>
+                    <p class="lesson-desc">Бітімгершілік процесі, ортақ шешім іздеу, win-win тәсілі</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Бітімгершілік процесін үйрену, win-win шешімдер табу.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория: Win-Win</h3>
+                        <p>Win-win дегеніміз — екі жақ та жеңіске жететін шешім. Бұл ынтымақтастықтың ең жоғары деңгейі.</p>
+                        <div class="win-win-diagram">
+                            <div class="ww-quadrant">
+                                <div class="ww-box lose-win">
+                                    <h4>Жеңіс-Жеңіліс</h4>
+                                    <p>"Мен жеңемін, сен жеңілейсің"</p>
+                                </div>
+                                <div class="ww-box lose-lose">
+                                    <h4>Жеңіліс-Жеңіліс</h4>
+                                    <p>"Екеуіміз де жеңілейміз"</p>
+                                </div>
+                                <div class="ww-box win-lose">
+                                    <h4>Жеңіс-Жеңіліс</h4>
+                                    <p>"Сен жеңесің, мен жеңілеймін"</p>
+                                </div>
+                                <div class="ww-box win-win">
+                                    <h4>Жеңіс-Жеңіс ⭐</h4>
+                                    <p>"Екеуіміз де жеңеміз"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📝 Бітімгершілік қадамдары</h3>
+                        <div class="steps-list">
+                            <div class="step-item">
+                                <div class="step-num">1</div>
+                                <div class="step-content">
+                                    <h4>Конфликтті мойындау</h4>
+                                    <p>"Бізде мәселе бар екенін көріп тұрмын"</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-num">2</div>
+                                <div class="step-content">
+                                    <h4>Екі жақтың да позициясын тыңдау</h4>
+                                    <p>"Сенің ойыңды толық айт"</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-num">3</div>
+                                <div class="step-content">
+                                    <h4>Мүдделерді анықтау</h4>
+                                    <p>"Сен неге мұны қалайсың?"</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-num">4</div>
+                                <div class="step-content">
+                                    <h4>Ортақ шешім іздеу</h4>
+                                    <p>"Екеуімізге де тиімді нәрсе табайық"</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-num">5</div>
+                                <div class="step-content">
+                                    <h4>Келісім жасау</h4>
+                                    <p>"Біз мынаған келістік..."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Win-Win шешім"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі жағдайларға win-win шешім табу:</p>
+                            <div class="win-scenarios">
+                                <div class="win-item">
+                                    <p><strong>Сценарий:</strong> Екі дос бір кітапты оқығысы келеді, бірақ тек бір ғана бар.</p>
+                                    <p class="win-task">Win-win шешім:</p>
+                                    <textarea class="answer-input" placeholder="Шешім..." rows="3"></textarea>
+                                </div>
+                                <div class="win-item">
+                                    <p><strong>Сценарий:</strong> Екі оқушы бір партаны бөліскісі келеді, бірақ екеуі де шеткі орынды қалайды.</p>
+                                    <p class="win-task">Win-win шешім:</p>
+                                    <textarea class="answer-input" placeholder="Шешім..." rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Бітімгершілік қадамдары" ойыны:</strong></p>
+                            <div class="mediation-game">
+                                <div class="med-item">
+                                    <p class="med-scenario">Екі дос бір ойыншықты бөлісе алмай жатыр</p>
+                                    <div class="med-steps">
+                                        <div class="med-step" data-order="1">
+                                            <span class="med-num">?</span>
+                                            <p>"Сендер неге жанжалдасып жатырсыңдар?"</p>
+                                            <button class="med-btn">Бұл 1-қадам</button>
+                                        </div>
+                                        <div class="med-step" data-order="2">
+                                            <span class="med-num">?</span>
+                                            <p>"Екеуің де ойнағың келеді екен"</p>
+                                            <button class="med-btn">Бұл 2-қадам</button>
+                                        </div>
+                                        <div class="med-step" data-order="3">
+                                            <span class="med-num">?</span>
+                                            <p>"Бірге ойнайық немесе кезекпен ойнайық"</p>
+                                            <button class="med-btn">Бұл 3-қадам</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="med-score" id="med-score"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="3">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="4">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="5">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 5 -->
+            <div class="lesson-content" data-lesson="5">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 5/7</span>
+                    <h1>"Мен" хабарлары</h1>
+                    <p class="lesson-desc">"Мен" хабарларын қолдану, айыптаудан аулақ болу</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>"Мен" хабарларын қолдануды үйрену, айыптауды болдырмау.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>"Мен" хабарлары — бұл өз сезіміңді, ойыңды айту. "Сен" хабарлары — бұл айыптау.</p>
+                        <div class="message-comparison">
+                            <div class="msg-card you">
+                                <h4>❌ "Сен" хабары (Айыптау)</h4>
+                                <p>"Сен мені тыңдамайсың"</p>
+                                <p>"Сен әрқашан кешігіп келесің"</p>
+                                <p>"Сен мені ренжіттің"</p>
+                            </div>
+                            <div class="msg-card me">
+                                <h4>✅ "Мен" хабары (Сезім)</h4>
+                                <p>"Мен тыңдалмағанымды сезінемін"</p>
+                                <p>"Мен сенің кешігіп келгеніңді күткенде уайымдаймын"</p>
+                                <p>"Мен ренжідім, себебі бұл маған маңызды еді"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Сен → Мен"</h3>
+                        <div class="exercise-box">
+                            <p>"Сен" хабарларын "Мен" хабарларына айналдыр:</p>
+                            <div class="convert-list">
+                                <div class="conv-item">
+                                    <p class="conv-from">❌ "Сен мені елемейсің"</p>
+                                    <p class="conv-arrow">↓</p>
+                                    <textarea class="answer-input" placeholder="✅ Мен..." rows="2"></textarea>
+                                </div>
+                                <div class="conv-item">
+                                    <p class="conv-from">❌ "Сен әрқашан телефон қарайсың"</p>
+                                    <p class="conv-arrow">↓</p>
+                                    <textarea class="answer-input" placeholder="✅ Мен..." rows="2"></textarea>
+                                </div>
+                                <div class="conv-item">
+                                    <p class="conv-from">❌ "Сен мені мазақ еттің"</p>
+                                    <p class="conv-arrow">↓</p>
+                                    <textarea class="answer-input" placeholder="✅ Мен..." rows="2"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Мен хабарын тап" ойыны:</strong></p>
+                            <div class="message-game">
+                                <div class="mg-item">
+                                    <p class="mg-sentence">"Сен мені түсінбейсің"</p>
+                                    <div class="mg-choices">
+                                        <button class="mg-btn" data-correct="false">"Сен мені түсінуің керек"</button>
+                                        <button class="mg-btn" data-correct="true">"Мен түсіндірілмегенімді сезінемін"</button>
+                                    </div>
+                                </div>
+                                <div class="mg-item">
+                                    <p class="mg-sentence">"Сен әрқашан мені кешіктіресің"</p>
+                                    <div class="mg-choices">
+                                        <button class="mg-btn" data-correct="true">"Мен сенің уақытында келгеніңді қалаймын"</button>
+                                        <button class="mg-btn" data-correct="false">"Сен уақытында келуің керек"</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mg-score" id="mg-score">Дұрыс: 0/2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="4">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="5">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="6">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 6 -->
+            <div class="lesson-content" data-lesson="6">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 6/7</span>
+                    <h1>Кешіру</h1>
+                    <p class="lesson-desc">Кешіру процесі, кешірім сұрау, кешірудің маңыздылығы</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Кешіруді үйрену, кешірім сұрауды дұрыс істеу, кешірудің пайдасын түсіну.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Кешіру — бұл ренжіген адамға зиян келтірген адамды кінәсіздендіру емес, өзіңді босату.</p>
+                        <div class="forgiveness-benefits">
+                            <div class="fb-card">
+                                <h4>❤️ Эмоциялық</h4>
+                                <ul>
+                                    <li>Ашуды азайту</li>
+                                    <li>Көңіл-күйді жақсарту</li>
+                                    <li>Стресті төмендету</li>
+                                </ul>
+                            </div>
+                            <div class="fb-card">
+                                <h4>🧠 Психикалық</h4>
+                                <ul>
+                                    <li>Ұйқыны жақсарту</li>
+                                    <li>Концентрацияны арттыру</li>
+                                    <li>Өзін-өзі бағалауды арттыру</li>
+                                </ul>
+                            </div>
+                            <div class="fb-card">
+                                <h4>👥 Қарым-қатынас</h4>
+                                <ul>
+                                    <li>Сенімді қалпына келтіру</li>
+                                    <li>Достықты сақтау</li>
+                                    <li>Жаңа қарым-қатынасқа жол ашу</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Кешірім сұрау"</h3>
+                        <div class="exercise-box">
+                            <p>Дұрыс кешірім сұрау формуласы:</p>
+                            <div class="apology-formula">
+                                <div class="formula-step">
+                                    <span class="formula-num">1</span>
+                                    <p>Не істегеніңді мойындау</p>
+                                    <input type="text" class="formula-input" placeholder="Мен... істедім">
+                                </div>
+                                <div class="formula-step">
+                                    <span class="formula-num">2</span>
+                                    <p>Ол қандай әсер еткенін түсіну</p>
+                                    <input type="text" class="formula-input" placeholder="Мен бұл сені...">
+                                </div>
+                                <div class="formula-step">
+                                    <span class="formula-num">3</span>
+                                    <p>Кешірім сұрау</p>
+                                    <input type="text" class="formula-input" placeholder="Кешір...">
+                                </div>
+                                <div class="formula-step">
+                                    <span class="formula-num">4</span>
+                                    <p>Болашақта не істейтініңді айту</p>
+                                    <input type="text" class="formula-input" placeholder="Келесіде мен...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Кешірім сұрау" ойыны:</strong></p>
+                            <div class="apology-game">
+                                <div class="ap-item">
+                                    <p class="ap-scenario">Сен досыңның туған күнін ұмытып кеттің</p>
+                                    <div class="ap-choices">
+                                        <button class="ap-btn" data-correct="false">"Кешір, мен ұмытып кеттім"</button>
+                                        <button class="ap-btn" data-correct="true">"Кешір, мен туған күніңді ұмытып кеттім. Бұл сен үшін маңызды күн еді. Келесіде есте сақтаймын"</button>
+                                    </div>
+                                </div>
+                                <div class="ap-item">
+                                    <p class="ap-scenario">Сен досыңның құпиясын басқа адамға айтып қойдың</p>
+                                    <div class="ap-choices">
+                                        <button class="ap-btn" data-correct="true">"Мен сенің құпияңды айтып қойғаным үшін кешірім сұраймын. Мен сенің сеніміңді бұздым. Келесіде мұндай болмайды"</button>
+                                        <button class="ap-btn" data-correct="false">"Кешір, мен айттым"</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ap-score" id="ap-score">Дұрыс: 0/2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="5">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="6">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="7">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 7 -->
+            <div class="lesson-content" data-lesson="7">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 7/7</span>
+                    <h1>Практикалық сценарийлер</h1>
+                    <p class="lesson-desc">Рөлдік ойындар, конфликтті шешу практикасы</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎉 Құттықтаймыз!</h3>
+                        <div class="congrats-box">
+                            <div class="congrats-icon">🏆</div>
+                            <h2>Сен "Конфликтті шешу" тренингін аяқтадың!</h2>
+                            <p>Сен конфликтті тану, агрессияны басқару, бітімгершілік жасай алатын болдың.</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📋 Не үйрендік?</h3>
+                        <div class="summary-checklist">
+                            <div class="check-item"><span class="check-icon">✅</span><span>Конфликт түрлерін білемін</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Конфликт стилдерін ажыратамын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Агрессияны басқара аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Бітімгершілік жасай аламын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>"Мен" хабарларын қолданамын</span></div>
+                            <div class="check-item"><span class="check-icon">✅</span><span>Кешіруді үйрендім</span></div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎭 Рөлдік ойын</h3>
+                        <div class="exercise-box">
+                            <p>Досыңмен бірге рөлдік ойын ойна:</p>
+                            <div class="role-play">
+                                <div class="rp-scenario">
+                                    <h4>Сценарий: "Партаның дауы"</h4>
+                                    <p><strong>Рөл А:</strong> Сен партаның сол жақ шетінде отырасың, бірақ досың да осы жерді қалайды.</p>
+                                    <p><strong>Рөл Б:</strong> Сен де осы жерді қалайсың.</p>
+                                    <p><strong>Мақсат:</strong> Win-win шешім табу</p>
+                                    <ul>
+                                        <li>"Мен" хабарларын қолдану</li>
+                                        <li>Екі жақтың да мүддесін ескеру</li>
+                                        <li>Компромисс табу</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🏆 Бейдж</h3>
+                        <div class="badge-earned">
+                            <div class="badge-icon-large">⚖️</div>
+                            <h4>"Бітімгершіл" бейджі иеленілді!</h4>
+                            <p>Сен енді конфликттерді шеше аласың!</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🚀 Келесі қадам</h3>
+                        <div class="next-steps">
+                            <a href="training4.html" class="btn btn-primary btn-large">
+                                <span class="btn-icon">🤝</span>
+                                "Сенімді қарым-қатынас" тренингіне өту
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="6">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="7">✓ Тренингті аяқтау</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/training.js"></script>
+    <script>
+        // Training 3 specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            initConflictTypeGame();
+            initStyleGame();
+            initAggressionGame();
+            initMediationGame();
+            initMessageGame();
+            initApologyGame();
+        });
+
+        function initConflictTypeGame() {
+            const game = document.querySelector('.conflict-type-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.ct-item');
+            const scoreElement = document.getElementById('ct-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.ct-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initStyleGame() {
+            const game = document.querySelector('.style-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.sg-item');
+            const scoreElement = document.getElementById('sg-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.sg-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initAggressionGame() {
+            const game = document.querySelector('.aggression-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.ag-item');
+            const scoreElement = document.getElementById('ag-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.ag-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initMediationGame() {
+            const game = document.querySelector('.mediation-game');
+            if (!game) return;
+
+            const steps = game.querySelectorAll('.med-step');
+            const scoreElement = document.getElementById('med-score');
+            let currentOrder = 1;
+            let correctCount = 0;
+
+            steps.forEach(step => {
+                const btn = step.querySelector('.med-btn');
+                const numSpan = step.querySelector('.med-num');
+
+                btn.addEventListener('click', function() {
+                    const stepOrder = parseInt(step.getAttribute('data-order'));
+
+                    if (stepOrder === currentOrder) {
+                        numSpan.textContent = currentOrder;
+                        step.style.background = 'rgba(76, 175, 80, 0.2)';
+                        btn.disabled = true;
+                        currentOrder++;
+                        correctCount++;
+
+                        if (correctCount === steps.length) {
+                            if (scoreElement) {
+                                scoreElement.textContent = '🎉 Керемет! Барлық қадамдар дұрыс!';
+                                scoreElement.style.color = 'var(--primary)';
+                            }
+                        }
+                    } else {
+                        step.style.background = 'rgba(233, 30, 99, 0.2)';
+                        btn.textContent = 'Қайта көр';
+                        setTimeout(() => {
+                            step.style.background = '';
+                            btn.textContent = 'Бұл ' + stepOrder + '-қадам';
+                        }, 1000);
+                    }
+                });
+            });
+        }
+
+        function initMessageGame() {
+            const game = document.querySelector('.message-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.mg-item');
+            const scoreElement = document.getElementById('mg-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.mg-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+
+        function initApologyGame() {
+            const game = document.querySelector('.apology-game');
+            if (!game) return;
+
+            const items = game.querySelectorAll('.ap-item');
+            const scoreElement = document.getElementById('ap-score');
+            let correctCount = 0;
+
+            items.forEach(item => {
+                const buttons = item.querySelectorAll('.ap-btn');
+                buttons.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const isCorrect = this.getAttribute('data-correct') === 'true';
+                        buttons.forEach(b => {
+                            b.disabled = true;
+                            if (b === this) {
+                                b.classList.add(isCorrect ? 'correct' : 'incorrect');
+                            } else if (b.getAttribute('data-correct') === 'true') {
+                                b.classList.add('correct');
+                            }
+                        });
+                        if (isCorrect) correctCount++;
+                        if (scoreElement) scoreElement.textContent = `Дұрыс: ${correctCount}/${items.length}`;
+                    });
+                });
+            });
+        }
+    </script>
+</body>
+</html>

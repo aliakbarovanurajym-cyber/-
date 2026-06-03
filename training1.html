@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренинг 1: Өзіңді тану</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/training.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">ПсихоКеңес</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="theory.html">Теория</a></li>
+                <li><a href="trainings.html" class="active">Тренингтер</a></li>
+                <li><a href="practical.html">Практика</a></li>
+                <li><a href="interactive.html">Интерактив</a></li>
+                <li><a href="resources.html">Ресурстар</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="training-page">
+        <div class="training-sidebar">
+            <div class="training-info-card">
+                <div class="training-icon-large">🔍</div>
+                <h2>Өзіңді тану</h2>
+                <p>8 сабақ • 2 апта</p>
+                <div class="progress-ring">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                        <circle class="progress-bar" id="sidebar-progress" cx="50" cy="50" r="45"/>
+                    </svg>
+                    <div class="progress-text" id="sidebar-percent">0%</div>
+                </div>
+            </div>
+            <div class="lessons-nav">
+                <div class="lesson-nav-item active" data-lesson="1">
+                    <span class="nav-num">1</span>
+                    <span class="nav-title">Мен кіммін?</span>
+                    <span class="nav-status">🟡</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="2">
+                    <span class="nav-num">2</span>
+                    <span class="nav-title">Эмоциялар әлемі</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="3">
+                    <span class="nav-num">3</span>
+                    <span class="nav-title">Эмоцияларды басқару</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="4">
+                    <span class="nav-num">4</span>
+                    <span class="nav-title">Өзіндік құндылықтар</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="5">
+                    <span class="nav-num">5</span>
+                    <span class="nav-title">Өзін-өзі бағалау</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="6">
+                    <span class="nav-num">6</span>
+                    <span class="nav-title">Мақсат қою</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="7">
+                    <span class="nav-num">7</span>
+                    <span class="nav-title">Стресті басқару</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+                <div class="lesson-nav-item" data-lesson="8">
+                    <span class="nav-num">8</span>
+                    <span class="nav-title">Қорытынды</span>
+                    <span class="nav-status">⚪</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="training-main">
+            <!-- Lesson 1 -->
+            <div class="lesson-content active" data-lesson="1">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 1/8</span>
+                    <h1>Мен кіммін?</h1>
+                    <p class="lesson-desc">Өзін-өзі тану, жеке қасиеттерді анықтау, өзіндік портрет құру</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Бұл сабақта сен өзіңді жақынырақ танып, кім екеніңді, не ұнайтынын, не ұнамайтынын анықтайсың.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Өзін-өзі тану — бұл адамның өзі туралы білімінің жиынтығы. Бұл сенің:</p>
+                        <ul class="styled-list">
+                            <li><strong>Қасиеттеріңді</strong> (мейірімді, табанды, шығармашыл)</li>
+                            <li><strong>Қызығушылықтарыңды</strong> (не істегенді ұнайды)</li>
+                            <li><strong>Құндылықтарыңды</strong> (сен үшін не маңызды)</li>
+                            <li><strong>Армандарыңды</strong> (неге жеткің келеді)</li>
+                        </ul>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің өзіндік портретім"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі сұрақтарға шынайы жауап бер:</p>
+                            <div class="question-block">
+                                <label>1. Менің есімім... Менің жасыма... жастамын.</label>
+                                <textarea class="answer-input" placeholder="Жауабыңызды жазыңыз..." rows="2"></textarea>
+                            </div>
+                            <div class="question-block">
+                                <label>2. Менің 3 жақсы қасиетім:</label>
+                                <textarea class="answer-input" placeholder="1. ... 2. ... 3. ..." rows="3"></textarea>
+                            </div>
+                            <div class="question-block">
+                                <label>3. Менің 3 дамытуға тиісті қасиетім:</label>
+                                <textarea class="answer-input" placeholder="1. ... 2. ... 3. ..." rows="3"></textarea>
+                            </div>
+                            <div class="question-block">
+                                <label>4. Мен не істегенді жақсы көремін?</label>
+                                <textarea class="answer-input" placeholder="Жауабыңызды жазыңыз..." rows="3"></textarea>
+                            </div>
+                            <div class="question-block">
+                                <label>5. Мен үшін өмірде не маңызды?</label>
+                                <textarea class="answer-input" placeholder="Жауабыңызды жазыңыз..." rows="3"></textarea>
+                            </div>
+                            <div class="question-block">
+                                <label>6. Менің арманым не?</label>
+                                <textarea class="answer-input" placeholder="Жауабыңызды жазыңыз..." rows="3"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Сөз бұлты" ойыны:</strong> Өзіңе тән сөздерді таңда:</p>
+                            <div class="word-cloud" id="word-cloud-1">
+                                <span class="cloud-word" data-selected="false">Мейірімді</span>
+                                <span class="cloud-word" data-selected="false">Табанды</span>
+                                <span class="cloud-word" data-selected="false">Шығармашыл</span>
+                                <span class="cloud-word" data-selected="false">Ұяң</span>
+                                <span class="cloud-word" data-selected="false">Батыл</span>
+                                <span class="cloud-word" data-selected="false">Талапшыл</span>
+                                <span class="cloud-word" data-selected="false">Көңілді</span>
+                                <span class="cloud-word" data-selected="false">Ойшыл</span>
+                                <span class="cloud-word" data-selected="false">Қайратты</span>
+                                <span class="cloud-word" data-selected="false">Сабырлы</span>
+                                <span class="cloud-word" data-selected="false">Белсенді</span>
+                                <span class="cloud-word" data-selected="false">Жауапты</span>
+                            </div>
+                            <p class="cloud-result" id="cloud-result-1">Таңдалған сөздер: <span>0</span></p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>💡 Қорытынды</h3>
+                        <div class="summary-box">
+                            <p>Өзін-өзі тану — өмір бойы жалғасатын процесс. Бүгін сен өзің туралы жаңа нәрселер білдің. Осы жаттығуларды дәптерге жазып, уақыт өткенде қайта оқы.</p>
+                            <div class="key-points">
+                                <h4>Басты ойлар:</h4>
+                                <ul>
+                                    <li>Әр адам ерекше және құндылықты</li>
+                                    <li>Өз қасиеттеріңді білу — күшті жақтарыңды пайдалануға көмектеседі</li>
+                                    <li>Артықшылықтар мен кемшіліктер — бәрі дамытуға болады</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" disabled>← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="1">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="2">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 2 -->
+            <div class="lesson-content" data-lesson="2">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 2/8</span>
+                    <h1>Эмоциялар әлемі</h1>
+                    <p class="lesson-desc">Негізгі эмоцияларды тану, эмоцияларды атау және сипаттау</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Эмоцияларды тану, оларды дұрыс атау және өзіңнің эмоцияларын анықтауды үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Адамда 6 негізгі эмоция бар:</p>
+                        <div class="emotions-grid">
+                            <div class="emotion-box">
+                                <div class="emotion-emoji">😊</div>
+                                <h4>Қуаныш</h4>
+                                <p>Қанағаттану, рақат, мерей</p>
+                            </div>
+                            <div class="emotion-box">
+                                <div class="emotion-emoji">😢</div>
+                                <h4>Қайғы</h4>
+                                <p>Жоғалту, көңіл күйінің төмендеуі</p>
+                            </div>
+                            <div class="emotion-box">
+                                <div class="emotion-emoji">😠</div>
+                                <h4>Ашу</h4>
+                                <p>Шектеуді бұзу, әділетсіздік</p>
+                            </div>
+                            <div class="emotion-box">
+                                <div class="emotion-emoji">😨</div>
+                                <h4>Қорқыныш</h4>
+                                <p>Қауіп, белгісіздік</p>
+                            </div>
+                            <div class="emotion-box">
+                                <div class="emotion-emoji">🤢</div>
+                                <h4>Жирену</h4>
+                                <p>Табиғи жирену, моральдық жирену</p>
+                            </div>
+                            <div class="emotion-box">
+                                <div class="emotion-emoji">😲</div>
+                                <h4>Таңдану</h4>
+                                <p>Күтпеген нәрсе, таң қалу</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Эмоцияларды атау"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі жағдайларды оқы және қандай эмоция сезінетініңді ата:</p>
+                            <div class="scenario-list">
+                                <div class="scenario-item">
+                                    <p><strong>1.</strong> Сен экзаменнен жақсы баға алдың.</p>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="scenario-item">
+                                    <p><strong>2.</strong> Досың сенің құпияңды басқа адамға айтып қойды.</p>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="scenario-item">
+                                    <p><strong>3.</strong> Түнде үйде жалғызсың және дыбыс естідің.</p>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="scenario-item">
+                                    <p><strong>4.</strong> Сенің ең сүйікті командаң жеңіске жетті.</p>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                                <div class="scenario-item">
+                                    <p><strong>5.</strong> Біреу сенің алдыңда басқа адамды мазақ етті.</p>
+                                    <input type="text" class="answer-input" placeholder="Эмоция...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Эмоциялар карточкалары" ойыны:</strong> Суретті эмоциямен сәйкестендір:</p>
+                            <div class="emotion-match-game" id="emotion-game">
+                                <div class="match-row">
+                                    <div class="match-face">😊</div>
+                                    <div class="match-options">
+                                        <button class="match-btn" data-correct="true">Қуаныш</button>
+                                        <button class="match-btn" data-correct="false">Қайғы</button>
+                                        <button class="match-btn" data-correct="false">Ашу</button>
+                                    </div>
+                                </div>
+                                <div class="match-row">
+                                    <div class="match-face">😢</div>
+                                    <div class="match-options">
+                                        <button class="match-btn" data-correct="false">Қорқыныш</button>
+                                        <button class="match-btn" data-correct="true">Қайғы</button>
+                                        <button class="match-btn" data-correct="false">Таңдану</button>
+                                    </div>
+                                </div>
+                                <div class="match-row">
+                                    <div class="match-face">😠</div>
+                                    <div class="match-options">
+                                        <button class="match-btn" data-correct="false">Қуаныш</button>
+                                        <button class="match-btn" data-correct="true">Ашу</button>
+                                        <button class="match-btn" data-correct="false">Жирену</button>
+                                    </div>
+                                </div>
+                                <div class="match-row">
+                                    <div class="match-face">😨</div>
+                                    <div class="match-options">
+                                        <button class="match-btn" data-correct="true">Қорқыныш</button>
+                                        <button class="match-btn" data-correct="false">Таңдану</button>
+                                        <button class="match-btn" data-correct="false">Қайғы</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="match-score" id="emotion-score">Дұрыс: 0/4</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="1">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="2">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="3">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 3 -->
+            <div class="lesson-content" data-lesson="3">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 3/8</span>
+                    <h1>Эмоцияларды басқару</h1>
+                    <p class="lesson-desc">Эмоцияларды тану техникалары, релаксация әдістері</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Күшті эмоцияларды басқару техникаларын үйрену, релаксация және тыныс алу жаттығуларын практикалау.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Эмоцияларды басқару дегеніміз — эмоцияларды басу емес, оларды дұрыс түсіну және тиімді әрекет ету.</p>
+                        <div class="technique-cards">
+                            <div class="technique-card">
+                                <h4>🫁 4-7-8 Тыныс алу</h4>
+                                <ol>
+                                    <li>4 секунд ішке тыныс ал</li>
+                                    <li>7 секунд ұста</li>
+                                    <li>8 секунд сыртқа шығар</li>
+                                    <li>4 рет қайтала</li>
+                                </ol>
+                            </div>
+                            <div class="technique-card">
+                                <h4>👁️ 5-4-3-2-1 Техникасы</h4>
+                                <ol>
+                                    <li>5 нәрсені <strong>көр</strong></li>
+                                    <li>4 нәрсені <strong>ести</strong></li>
+                                    <li>3 нәрсені <strong>сези</strong></li>
+                                    <li>2 нәрсені <strong>иісі</strong></li>
+                                    <li>1 нәрсені <strong>дәмі</strong></li>
+                                </ol>
+                            </div>
+                            <div class="technique-card">
+                                <h4>✍️ Жазу</h4>
+                                <ol>
+                                    <li>Эмоцияңды ата</li>
+                                    <li>Неге сезінетініңді жаз</li>
+                                    <li>Денеңде не сезінесін сипатта</li>
+                                    <li>Не істегің келетінін жаз</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Тыныс алу практикасы"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі тыныс алу жаттығуын орында:</p>
+                            <div class="breathing-exercise">
+                                <div class="breath-circle" id="breath-circle">
+                                    <span class="breath-text">Дайындал</span>
+                                </div>
+                                <div class="breath-controls">
+                                    <button class="btn btn-primary" id="start-breath">Бастау</button>
+                                    <p class="breath-instruction" id="breath-instruction">"Бастау" батырмасын басып, тыныс алу жаттығуын баста</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Эмоция + Техника = Шешім" ойыны:</strong></p>
+                            <div class="emotion-solution-game">
+                                <div class="es-item">
+                                    <div class="es-emotion">😠 Ашуланғанда</div>
+                                    <div class="es-arrow">→</div>
+                                    <div class="es-choices">
+                                        <button class="es-btn" data-correct="true">10 рет терең тыныс алу</button>
+                                        <button class="es-btn" data-correct="false">Айқайлап, есікті slam жасау</button>
+                                    </div>
+                                </div>
+                                <div class="es-item">
+                                    <div class="es-emotion">😨 Қорққанда</div>
+                                    <div class="es-arrow">→</div>
+                                    <div class="es-choices">
+                                        <button class="es-btn" data-correct="false">Көзіңді жұмып, ештеңе көрмеу</button>
+                                        <button class="es-btn" data-correct="true">5-4-3-2-1 техникасын қолдану</button>
+                                    </div>
+                                </div>
+                                <div class="es-item">
+                                    <div class="es-emotion">😢 Қайғы болғанда</div>
+                                    <div class="es-arrow">→</div>
+                                    <div class="es-choices">
+                                        <button class="es-btn" data-correct="true">Эмоцияларды жазу</button>
+                                        <button class="es-btn" data-correct="false">Барлық уақытта телефон қарау</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="es-score" id="es-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="2">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="3">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="4">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 4 -->
+            <div class="lesson-content" data-lesson="4">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 4/8</span>
+                    <h1>Өзіндік құндылықтар</h1>
+                    <p class="lesson-desc">Құндылықтарды анықтау, олардың маңыздылығын бағалау</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Өзіңнің негізгі құндылықтарыңды анықтау және олар өміріңе қалай әсер ететінін түсіну.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Құндылықтар — бұл сен үшін маңызды нәрселер. Олар сенің шешімдеріңді, мінез-құлқыңды және қарым-қатынасыңды анықтайды.</p>
+                        <div class="values-list">
+                            <div class="value-item">
+                                <span class="value-icon">👨‍👩‍👧‍👦</span>
+                                <span class="value-name">Отбасы</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">🎓</span>
+                                <span class="value-name">Білім</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">❤️</span>
+                                <span class="value-name">Достық</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">⚖️</span>
+                                <span class="value-name">Әділеттілік</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">💪</span>
+                                <span class="value-name">Денсаулық</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">🎨</span>
+                                <span class="value-name">Шығармашылық</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">🤝</span>
+                                <span class="value-name">Ынтымақтастық</span>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon">🔍</span>
+                                <span class="value-name">Шындық</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің құндылықтарым"</h3>
+                        <div class="exercise-box">
+                            <p>Төмендегі құндылықтарды маңыздылығы бойынша ретте (1-ең маңызды, 8-ең аз маңызды):</p>
+                            <div class="ranking-list" id="values-ranking">
+                                <div class="rank-item" draggable="true" data-value="Отбасы">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Отбасы</span>
+                                    <span class="rank-num">1</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Достық">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Достық</span>
+                                    <span class="rank-num">2</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Білім">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Білім</span>
+                                    <span class="rank-num">3</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Денсаулық">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Денсаулық</span>
+                                    <span class="rank-num">4</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Әділеттілік">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Әділеттілік</span>
+                                    <span class="rank-num">5</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Шығармашылық">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Шығармашылық</span>
+                                    <span class="rank-num">6</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Байлық">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Байлық</span>
+                                    <span class="rank-num">7</span>
+                                </div>
+                                <div class="rank-item" draggable="true" data-value="Бедел">
+                                    <span class="drag-handle">☰</span>
+                                    <span class="rank-name">Бедел</span>
+                                    <span class="rank-num">8</span>
+                                </div>
+                            </div>
+                            <p class="ranking-hint">👆 Сөздерді сүйреп, маңыздылығы бойынша ретте</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Құндылық vs іс-әрекет" ойыны:</strong></p>
+                            <div class="value-action-game">
+                                <div class="va-item">
+                                    <p>Егер сенің ең маңызды құндылығың <strong>Достық</strong> болса, бірақ сен досыңа көмектеспесең...</p>
+                                    <div class="va-choices">
+                                        <button class="va-btn" data-correct="false">Бұл маңызды емес</button>
+                                        <button class="va-btn" data-correct="true">Құндылық пен іс-әрекет сәйкес келуі керек</button>
+                                    </div>
+                                </div>
+                                <div class="va-item">
+                                    <p>Егер сенің құндылығың <strong>Әділеттілік</strong> болса, бірақ біреуді мазақ етсең...</p>
+                                    <div class="va-choices">
+                                        <button class="va-btn" data-correct="true">Бұл құндылыққа қайшы</button>
+                                        <button class="va-btn" data-correct="false">Бұл тек шындықты айту</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="va-score" id="va-score">Дұрыс: 0/2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="3">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="4">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="5">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 5 -->
+            <div class="lesson-content" data-lesson="5">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 5/8</span>
+                    <h1>Өзін-өзі бағалау</h1>
+                    <p class="lesson-desc">Өзіндік құрмет, өзін-өзі қабылдау, позитивті ойлау</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Өзін-өзі бағалауды арттыру, позитивті ойлау техникаларын үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Өзін-өзі бағалау — бұл өзіңді қандай көріп, қандай сезінетініңді білдіреді. Жоғары өзін-өзі бағалау:</p>
+                        <ul class="styled-list">
+                            <li>Қиындықтарға төтеп беруге көмектеседі</li>
+                            <li>Жаңа нәрселерді үйренуге ынталандырады</li>
+                            <li>Қарым-қатынасқа сенімділік береді</li>
+                            <li>Ментальды денсаулықты жақсартады</li>
+                        </ul>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің жетістіктерім"</h3>
+                        <div class="exercise-box">
+                            <p>Өміріңдегі 10 жетістігіңді жаз (кішкентай немесе үлкен):</p>
+                            <div class="achievements-list">
+                                <div class="achievement-item">
+                                    <span class="ach-num">1</span>
+                                    <input type="text" class="ach-input" placeholder="Мысал: Бірінші кітап оқыдым">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">2</span>
+                                    <input type="text" class="ach-input" placeholder="Мысал: Дос таптым">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">3</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">4</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">5</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">6</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">7</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">8</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">9</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="ach-num">10</span>
+                                    <input type="text" class="ach-input" placeholder="...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Негативті → Позитивті" ойыны:</strong></p>
+                            <div class="positive-game">
+                                <div class="pos-item">
+                                    <div class="neg-thought">"Мен ештеңе істей алмаймын"</div>
+                                    <div class="pos-arrow">→</div>
+                                    <div class="pos-choices">
+                                        <button class="pos-btn" data-correct="false">"Мен нашар адаммын"</button>
+                                        <button class="pos-btn" data-correct="true">"Мен үйрене аламын, уақыт керек"</button>
+                                    </div>
+                                </div>
+                                <div class="pos-item">
+                                    <div class="neg-thought">"Барлығы мені жек көреді"</div>
+                                    <div class="pos-arrow">→</div>
+                                    <div class="pos-choices">
+                                        <button class="pos-btn" data-correct="true">"Барлығы емес, кейбіреулер ғана. Менің достарым бар"</button>
+                                        <button class="pos-btn" data-correct="false">"Мен оқшаулануым керек"</button>
+                                    </div>
+                                </div>
+                                <div class="pos-item">
+                                    <div class="neg-thought">"Мен сұмдық көрінемін"</div>
+                                    <div class="pos-arrow">→</div>
+                                    <div class="pos-choices">
+                                        <button class="pos-btn" data-correct="false">"Мен сұмдық көрінемін, бұл шындық"</button>
+                                        <button class="pos-btn" data-correct="true">"Мен ерекшемін, сыртқы келбетім — менің бір бөлігім ғана"</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pos-score" id="pos-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="4">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="5">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="6">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 6 -->
+            <div class="lesson-content" data-lesson="6">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 6/8</span>
+                    <h1>Мақсат қою</h1>
+                    <p class="lesson-desc">SMART мақсаттар, жоспарлау, мотивация</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>SMART мақсаттар қою техникасын үйрену, жоспар құру дағдыларын дамыту.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория: SMART мақсаттар</h3>
+                        <div class="smart-cards">
+                            <div class="smart-card">
+                                <div class="smart-letter">S</div>
+                                <h4>Specific (Нақты)</h4>
+                                <p>Мақсат нақты болуы керек</p>
+                                <p class="example">❌ "Спортпен айналысамын" → ✅ "Күн сайын 30 минут жүгіремін"</p>
+                            </div>
+                            <div class="smart-card">
+                                <div class="smart-letter">M</div>
+                                <h4>Measurable (Өлшенетін)</h4>
+                                <p>Мақсатты өлшеуге болуы керек</p>
+                                <p class="example">❌ "Жақсы оқимын" → ✅ "Үлгерімді 4-ке көтеремін"</p>
+                            </div>
+                            <div class="smart-card">
+                                <div class="smart-letter">A</div>
+                                <h4>Achievable (Жетімді)</h4>
+                                <p>Мақсат жетуге болатын болуы керек</p>
+                                <p class="example">❌ "Бір аптада 10 кг арықтаймын" → ✅ "Аптасына 0.5 кг арықтаймын"</p>
+                            </div>
+                            <div class="smart-card">
+                                <div class="smart-letter">R</div>
+                                <h4>Relevant (Тиісті)</h4>
+                                <p>Мақсат сен үшін маңызды болуы керек</p>
+                                <p class="example">❌ "Бәрі үйреніп жатқан нәрсені үйренемін" → ✅ "Менің қызығушылығыма сай нәрсені үйренемін"</p>
+                            </div>
+                            <div class="smart-card">
+                                <div class="smart-letter">T</div>
+                                <h4>Time-bound (Уақыт шектеулі)</h4>
+                                <p>Мақсатқа мерзім қою керек</p>
+                                <p class="example">❌ "Кітап оқимын" → ✅ "Бір айда 3 кітап оқимын"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің SMART мақсатым"</h3>
+                        <div class="exercise-box">
+                            <p>Өзіңе 3 SMART мақсат қой:</p>
+                            <div class="smart-form">
+                                <div class="smart-goal">
+                                    <h4>Мақсат 1: Оқу</h4>
+                                    <div class="smart-fields">
+                                        <input type="text" class="smart-input" placeholder="Не? (Нақты)">
+                                        <input type="text" class="smart-input" placeholder="Қалай өлшейсің? (Өлшенетін)">
+                                        <input type="text" class="smart-input" placeholder="Қашан аяқтайсың? (Уақыт)">
+                                    </div>
+                                </div>
+                                <div class="smart-goal">
+                                    <h4>Мақсат 2: Денсаулық</h4>
+                                    <div class="smart-fields">
+                                        <input type="text" class="smart-input" placeholder="Не? (Нақты)">
+                                        <input type="text" class="smart-input" placeholder="Қалай өлшейсің? (Өлшенетін)">
+                                        <input type="text" class="smart-input" placeholder="Қашан аяқтайсың? (Уақыт)">
+                                    </div>
+                                </div>
+                                <div class="smart-goal">
+                                    <h4>Мақсат 3: Қарым-қатынас</h4>
+                                    <div class="smart-fields">
+                                        <input type="text" class="smart-input" placeholder="Не? (Нақты)">
+                                        <input type="text" class="smart-input" placeholder="Қалай өлшейсің? (Өлшенетін)">
+                                        <input type="text" class="smart-input" placeholder="Қашан аяқтайсың? (Уақыт)">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"SMART тексеру" ойыны:</strong> Мақсаттарды SMART критерийлері бойынша тексер:</p>
+                            <div class="smart-check-game">
+                                <div class="sc-item">
+                                    <p class="sc-goal">"Мен жақсы оқушы боламын"</p>
+                                    <div class="sc-checks">
+                                        <label><input type="checkbox" data-correct="false"> Нақты</label>
+                                        <label><input type="checkbox" data-correct="false"> Өлшенетін</label>
+                                        <label><input type="checkbox" data-correct="false"> Жетімді</label>
+                                        <label><input type="checkbox" data-correct="true"> Тиісті</label>
+                                        <label><input type="checkbox" data-correct="false"> Уақыт шектеулі</label>
+                                    </div>
+                                    <div class="sc-feedback"></div>
+                                </div>
+                                <div class="sc-item">
+                                    <p class="sc-goal">"Мен 2 айда ағылшын тілінен B1 деңгейіне жетемін"</p>
+                                    <div class="sc-checks">
+                                        <label><input type="checkbox" data-correct="true"> Нақты</label>
+                                        <label><input type="checkbox" data-correct="true"> Өлшенетін</label>
+                                        <label><input type="checkbox" data-correct="true"> Жетімді</label>
+                                        <label><input type="checkbox" data-correct="true"> Тиісті</label>
+                                        <label><input type="checkbox" data-correct="true"> Уақыт шектеулі</label>
+                                    </div>
+                                    <div class="sc-feedback"></div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" id="check-smart">Тексеру</button>
+                            <div class="sc-score" id="sc-score"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="5">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="6">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="7">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 7 -->
+            <div class="lesson-content" data-lesson="7">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 7/8</span>
+                    <h1>Стресті басқару</h1>
+                    <p class="lesson-desc">Стресс себептері, басқару стратегиялары, копинг-механизмдер</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎯 Сабақ мақсаты</h3>
+                        <p>Стресс себептерін анықтау, тиімді копинг стратегияларын үйрену.</p>
+                    </div>
+                    <div class="content-block">
+                        <h3>📖 Теория</h3>
+                        <p>Стресс — бұл дене мен психиканың шамадан тыс талаптарға жауабы. Стресс:</p>
+                        <ul class="styled-list">
+                            <li><strong>Жақсы (эустресс):</strong> мотивация, белсенділік</li>
+                            <li><strong>Жаман (дистресс):</strong> шаршау, тревожность, депрессия</li>
+                        </ul>
+                        <div class="stress-symptoms">
+                            <h4>Стресс белгілері:</h4>
+                            <div class="symptom-grid">
+                                <div class="symptom-card">
+                                    <h5>🧠 Психикалық</h5>
+                                    <ul>
+                                        <li>Үнемі уайымдау</li>
+                                        <li>Концентрацияның бұзылуы</li>
+                                        <li>Ұйқының бұзылуы</li>
+                                        <li>Тітіркену</li>
+                                    </ul>
+                                </div>
+                                <div class="symptom-card">
+                                    <h5>💪 Дене</h5>
+                                    <ul>
+                                        <li>Бас ауруы</li>
+                                        <li>Бұлшықет кернеуі</li>
+                                        <li>Жүрек соғуын жиілеуі</li>
+                                        <li>Тәбеттің өзгеруі</li>
+                                    </ul>
+                                </div>
+                                <div class="symptom-card">
+                                    <h5>😔 Эмоциялық</h5>
+                                    <ul>
+                                        <li>Көңіл-күйдің төмендеуі</li>
+                                        <li>Өзін-өзі күмәндану</li>
+                                        <li>Оқшаулану</li>
+                                        <li>Көңілсіздік</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>✏️ Жаттығу: "Менің стресс карта"</h3>
+                        <div class="exercise-box">
+                            <p>Сенің өміріңдегі стресс факторларын анықта:</p>
+                            <div class="stress-map">
+                                <div class="stress-area">
+                                    <h4>🏫 Мектеп</h4>
+                                    <textarea class="answer-input" placeholder="Мысал: Экзамендер, мұғалімдер, сыныптастар..." rows="3"></textarea>
+                                </div>
+                                <div class="stress-area">
+                                    <h4>🏠 Үй</h4>
+                                    <textarea class="answer-input" placeholder="Мысал: Ата-анамен қарым-қатынас, үй тапсырмалары..." rows="3"></textarea>
+                                </div>
+                                <div class="stress-area">
+                                    <h4>👥 Достар</h4>
+                                    <textarea class="answer-input" placeholder="Мысал: Кикілжің, сенімсіздік..." rows="3"></textarea>
+                                </div>
+                                <div class="stress-area">
+                                    <h4>📱 Әлеуметтік желілер</h4>
+                                    <textarea class="answer-input" placeholder="Мысал: Кибербуллинг, салыстыру..." rows="3"></textarea>
+                                </div>
+                                <div class="stress-area">
+                                    <h4>💪 Өзім</h4>
+                                    <textarea class="answer-input" placeholder="Мысал: Өзін-өзі күмәндану, мақсаттар..." rows="3"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🎮 Интерактивті тапсырма</h3>
+                        <div class="interactive-box">
+                            <p><strong>"Стресс стратегиясы" ойыны:</strong> Стресс жағдайында дұрыс стратегияны таңда:</p>
+                            <div class="stress-strategy-game">
+                                <div class="ss-item">
+                                    <p class="ss-situation">Экзаменге 1 күн қалды, сен дайын емессің</p>
+                                    <div class="ss-choices">
+                                        <button class="ss-btn" data-correct="false">😰 Түн бойы уайымдау</button>
+                                        <button class="ss-btn" data-correct="true">📚 Маңызды тақырыптарды бөліп, жоспар құру</button>
+                                        <button class="ss-btn" data-correct="false">🎮 Ойын ойнап, уақытты өткізу</button>
+                                    </div>
+                                </div>
+                                <div class="ss-item">
+                                    <p class="ss-situation">Досың сені мазақ етті барлық алдында</p>
+                                    <div class="ss-choices">
+                                        <button class="ss-btn" data-correct="false">😡 Ашуланып, кері шабуыл жасау</button>
+                                        <button class="ss-btn" data-correct="true">🗣️ Кейін жеке сөйлесу, өз сезіміңді айту</button>
+                                        <button class="ss-btn" data-correct="false">😔 Іштей ренжіп, ештеңе айтпау</button>
+                                    </div>
+                                </div>
+                                <div class="ss-item">
+                                    <p class="ss-situation">Үй тапсырмасы тым көп, уақыт жетпей жатыр</p>
+                                    <div class="ss-choices">
+                                        <button class="ss-btn" data-correct="true">📝 Приоритеттерді анықтап, маңыздысын алдымен істеу</button>
+                                        <button class="ss-btn" data-correct="false">😴 Бәрін тастап, ұйықтау</button>
+                                        <button class="ss-btn" data-correct="false">📱 Телефон қарап, уақыт өткізу</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ss-score" id="ss-score">Дұрыс: 0/3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="6">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="7">✓ Сабақты аяқтау</button>
+                    <button class="btn btn-primary btn-next" data-lesson="8">Келесі →</button>
+                </div>
+            </div>
+
+            <!-- Lesson 8 -->
+            <div class="lesson-content" data-lesson="8">
+                <div class="lesson-header">
+                    <span class="lesson-badge">Сабақ 8/8</span>
+                    <h1>Қорытынды</h1>
+                    <p class="lesson-desc">Өзін-өзі тану жоспарын құру, практикалық кеңестер</p>
+                </div>
+                <div class="lesson-body">
+                    <div class="content-block">
+                        <h3>🎉 Құттықтаймыз!</h3>
+                        <div class="congrats-box">
+                            <div class="congrats-icon">🏆</div>
+                            <h2>Сен "Өзіңді тану" тренингін аяқтадың!</h2>
+                            <p>Сен өзің туралы көптеген жаңа нәрселер білдің. Енді осы білімді өміріңде қолдану керек.</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📋 Не үйрендік?</h3>
+                        <div class="summary-checklist">
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>Өз қасиеттерімді білемін</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>Эмоцияларды танимын</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>Эмоцияларды басқару техникаларын білемін</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>Өзіндік құндылықтарымды анықтаймын</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>Өзін-өзі бағалауды арттырамын</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>SMART мақсаттар қоямын</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✅</span>
+                                <span>Стресті басқаруды үйрендім</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>📝 Өзін-өзі тану жоспары</h3>
+                        <div class="exercise-box">
+                            <p>Келесі аптаға өзін-өзі тану жоспарын құру:</p>
+                            <div class="plan-template">
+                                <div class="plan-day">
+                                    <h4>Дүйсенбі</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: 10 минут медитация">
+                                </div>
+                                <div class="plan-day">
+                                    <h4>Сейсенбі</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: Эмоциялар күнделігін жазу">
+                                </div>
+                                <div class="plan-day">
+                                    <h4>Сәрсенбі</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: Досыммен ашық сөйлесу">
+                                </div>
+                                <div class="plan-day">
+                                    <h4>Бейсенбі</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: SMART мақсатты қайта қарау">
+                                </div>
+                                <div class="plan-day">
+                                    <h4>Жұма</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: Апта қорытындысын жасау">
+                                </div>
+                                <div class="plan-day">
+                                    <h4>Сенбі</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: Жаңа хоббиге уақыт бөлю">
+                                </div>
+                                <div class="plan-day">
+                                    <h4>Жексенбі</h4>
+                                    <input type="text" class="plan-input" placeholder="Мысал: Демалыс, релаксация">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🏆 Бейдж</h3>
+                        <div class="badge-earned">
+                            <div class="badge-icon-large">🌱</div>
+                            <h4>"Бастаушы" бейджі иеленілді!</h4>
+                            <p>Сен өзіңді тану сапарына аттандың. Бұл үлкен жетістік!</p>
+                        </div>
+                    </div>
+                    <div class="content-block">
+                        <h3>🚀 Келесі қадам</h3>
+                        <div class="next-steps">
+                            <p>Енді келесі тренингке өтуге дайынсың ба?</p>
+                            <a href="training2.html" class="btn btn-primary btn-large">
+                                <span class="btn-icon">👂</span>
+                                "Активті тыңдау" тренингіне өту
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lesson-footer">
+                    <button class="btn btn-secondary btn-prev" data-lesson="7">← Алдыңғы</button>
+                    <button class="btn btn-primary btn-complete" data-lesson="8">✓ Тренингті аяқтау</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/training.js"></script>
+</body>
+</html>

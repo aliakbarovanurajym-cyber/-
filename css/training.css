@@ -1,0 +1,1373 @@
+/* Training Page Layout */
+.training-page {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: calc(100vh - 70px);
+    background: var(--background);
+}
+
+/* Sidebar */
+.training-sidebar {
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 30px 20px;
+    position: sticky;
+    top: 70px;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+}
+
+.training-info-card {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+    border-radius: var(--radius-lg);
+    margin-bottom: 25px;
+}
+
+.training-info-card .training-icon-large {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.training-info-card h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.training-info-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+}
+
+.progress-ring {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+}
+
+.progress-ring svg {
+    transform: rotate(-90deg);
+    width: 100%;
+    height: 100%;
+}
+
+.progress-ring .progress-bg {
+    fill: none;
+    stroke: rgba(255,255,255,0.5);
+    stroke-width: 8;
+}
+
+.progress-ring .progress-bar {
+    fill: none;
+    stroke: var(--primary);
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: 283;
+    stroke-dashoffset: 283;
+    transition: stroke-dashoffset 0.5s ease;
+}
+
+.progress-ring .progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* Lessons Navigation */
+.lessons-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lesson-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    background: var(--background);
+}
+
+.lesson-nav-item:hover {
+    background: rgba(46, 125, 50, 0.1);
+}
+
+.lesson-nav-item.active {
+    background: var(--primary);
+    color: white;
+}
+
+.lesson-nav-item.completed {
+    background: rgba(76, 175, 80, 0.15);
+    color: var(--primary);
+}
+
+.nav-num {
+    width: 28px;
+    height: 28px;
+    background: rgba(0,0,0,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.lesson-nav-item.active .nav-num {
+    background: rgba(255,255,255,0.3);
+}
+
+.nav-title {
+    flex: 1;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.nav-status {
+    font-size: 0.8rem;
+}
+
+/* Main Content */
+.training-main {
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.lesson-content {
+    display: none;
+    max-width: 800px;
+}
+
+.lesson-content.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.lesson-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--border);
+}
+
+.lesson-badge {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.lesson-header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.lesson-desc {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+/* Content Blocks */
+.content-block {
+    margin-bottom: 35px;
+}
+
+.content-block h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.content-block p {
+    margin-bottom: 15px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.styled-list {
+    list-style: none;
+    padding: 0;
+}
+
+.styled-list li {
+    padding: 10px 0;
+    padding-left: 30px;
+    position: relative;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border);
+}
+
+.styled-list li:last-child {
+    border-bottom: none;
+}
+
+.styled-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Exercise Box */
+.exercise-box {
+    background: var(--background);
+    padding: 25px;
+    border-radius: var(--radius-lg);
+    border: 2px solid var(--border);
+}
+
+.exercise-box > p {
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.question-block {
+    margin-bottom: 20px;
+}
+
+.question-block label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.answer-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition);
+    resize: vertical;
+}
+
+.answer-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1);
+}
+
+/* Interactive Box */
+.interactive-box {
+    background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+    padding: 25px;
+    border-radius: var(--radius-lg);
+    border: 2px solid var(--secondary-light);
+}
+
+.interactive-box > p {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Word Cloud */
+.word-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.cloud-word {
+    padding: 8px 16px;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: var(--transition);
+    border: 2px solid transparent;
+    font-weight: 600;
+}
+
+.cloud-word:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.cloud-word.selected {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.cloud-result {
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.cloud-result span {
+    color: var(--primary);
+    font-weight: 800;
+}
+
+/* Emotions Grid */
+.emotions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.emotion-box {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.emotion-box:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.emotion-emoji {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.emotion-box h4 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.emotion-box p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Scenario List */
+.scenario-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.scenario-item {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+}
+
+.scenario-item p {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.scenario-item .answer-input {
+    margin-top: 10px;
+}
+
+/* Emotion Match Game */
+.emotion-match-game {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.match-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+}
+
+.match-face {
+    font-size: 40px;
+    width: 60px;
+    text-align: center;
+}
+
+.match-options {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+.match-btn {
+    padding: 10px 20px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.match-btn:hover {
+    border-color: var(--primary);
+    background: rgba(46, 125, 50, 0.05);
+}
+
+.match-btn.correct {
+    background: rgba(76, 175, 80, 0.2);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.match-btn.incorrect {
+    background: rgba(233, 30, 99, 0.2);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.match-btn:disabled {
+    cursor: default;
+}
+
+.match-score {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--primary);
+}
+
+/* Technique Cards */
+.technique-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.technique-card {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.technique-card h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+.technique-card ol {
+    padding-left: 20px;
+}
+
+.technique-card ol li {
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+}
+
+/* Breathing Exercise */
+.breathing-exercise {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.breath-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-light), var(--primary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 4s ease;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+.breath-circle.inhale {
+    transform: scale(1.5);
+}
+
+.breath-circle.hold {
+    transform: scale(1.5);
+}
+
+.breath-circle.exhale {
+    transform: scale(1);
+}
+
+.breath-text {
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.breath-controls {
+    text-align: center;
+}
+
+.breath-instruction {
+    margin-top: 10px;
+    color: var(--text-secondary);
+}
+
+/* Emotion Solution Game */
+.emotion-solution-game {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.es-item {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.es-emotion {
+    font-weight: 700;
+    font-size: 1.1rem;
+    min-width: 150px;
+}
+
+.es-arrow {
+    font-size: 1.5rem;
+    color: var(--secondary);
+}
+
+.es-choices {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.es-btn {
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.es-btn:hover {
+    border-color: var(--primary);
+}
+
+.es-btn.correct {
+    background: rgba(76, 175, 80, 0.2);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.es-btn.incorrect {
+    background: rgba(233, 30, 99, 0.2);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.es-btn:disabled {
+    cursor: default;
+}
+
+.es-score {
+    text-align: center;
+    font-weight: 700;
+    color: var(--primary);
+    margin-top: 10px;
+}
+
+/* Values List */
+.values-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.value-item {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.value-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.value-icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.value-name {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Ranking List */
+.ranking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.rank-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    background: white;
+    border-radius: var(--radius);
+    cursor: move;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.rank-item:hover {
+    border-color: var(--primary);
+}
+
+.rank-item.dragging {
+    opacity: 0.5;
+}
+
+.drag-handle {
+    cursor: move;
+    color: var(--text-light);
+}
+
+.rank-name {
+    flex: 1;
+    font-weight: 600;
+}
+
+.rank-num {
+    width: 30px;
+    height: 30px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.ranking-hint {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Value Action Game */
+.value-action-game {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.va-item {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+}
+
+.va-item p {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.va-choices {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.va-btn {
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.va-btn:hover {
+    border-color: var(--primary);
+}
+
+.va-btn.correct {
+    background: rgba(76, 175, 80, 0.2);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.va-btn.incorrect {
+    background: rgba(233, 30, 99, 0.2);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.va-btn:disabled {
+    cursor: default;
+}
+
+.va-score {
+    text-align: center;
+    font-weight: 700;
+    color: var(--primary);
+    margin-top: 10px;
+}
+
+/* Achievements List */
+.achievements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ach-num {
+    width: 30px;
+    height: 30px;
+    background: var(--secondary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.ach-input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+}
+
+.ach-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Positive Game */
+.positive-game {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pos-item {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.neg-thought {
+    background: rgba(233, 30, 99, 0.1);
+    padding: 10px 15px;
+    border-radius: var(--radius);
+    border-left: 4px solid var(--accent);
+    font-weight: 600;
+    min-width: 200px;
+    flex: 1;
+}
+
+.pos-arrow {
+    font-size: 1.5rem;
+    color: var(--secondary);
+}
+
+.pos-choices {
+    display: flex;
+    gap: 10px;
+    flex: 2;
+    flex-wrap: wrap;
+}
+
+.pos-btn {
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+    flex: 1;
+    min-width: 200px;
+}
+
+.pos-btn:hover {
+    border-color: var(--primary);
+}
+
+.pos-btn.correct {
+    background: rgba(76, 175, 80, 0.2);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.pos-btn.incorrect {
+    background: rgba(233, 30, 99, 0.2);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.pos-btn:disabled {
+    cursor: default;
+}
+
+.pos-score {
+    text-align: center;
+    font-weight: 700;
+    color: var(--primary);
+    margin-top: 10px;
+}
+
+/* SMART Cards */
+.smart-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.smart-card {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.smart-letter {
+    width: 40px;
+    height: 40px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.smart-card h4 {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.smart-card p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.smart-card .example {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    background: var(--background);
+    padding: 10px;
+    border-radius: var(--radius);
+    margin: 0;
+}
+
+/* SMART Form */
+.smart-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.smart-goal h4 {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.smart-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.smart-input {
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+}
+
+.smart-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* SMART Check Game */
+.smart-check-game {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.sc-item {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+}
+
+.sc-goal {
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: var(--background);
+    border-radius: var(--radius);
+}
+
+.sc-checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sc-checks label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.sc-checks input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+}
+
+.sc-feedback {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    display: none;
+}
+
+.sc-feedback.show {
+    display: block;
+}
+
+.sc-feedback.correct {
+    background: rgba(76, 175, 80, 0.1);
+    color: var(--primary);
+}
+
+.sc-feedback.incorrect {
+    background: rgba(233, 30, 99, 0.1);
+    color: var(--accent);
+}
+
+.sc-score {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+/* Stress Symptoms */
+.stress-symptoms {
+    margin-top: 20px;
+}
+
+.stress-symptoms h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.symptom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.symptom-card {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.symptom-card h5 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.symptom-card ul {
+    padding-left: 20px;
+}
+
+.symptom-card ul li {
+    margin-bottom: 5px;
+    color: var(--text-secondary);
+}
+
+/* Stress Map */
+.stress-map {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.stress-area {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+}
+
+.stress-area h4 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Stress Strategy Game */
+.stress-strategy-game {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ss-item {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+}
+
+.ss-situation {
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: var(--background);
+    border-radius: var(--radius);
+}
+
+.ss-choices {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.ss-btn {
+    padding: 10px 15px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+    flex: 1;
+    min-width: 150px;
+}
+
+.ss-btn:hover {
+    border-color: var(--primary);
+}
+
+.ss-btn.correct {
+    background: rgba(76, 175, 80, 0.2);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.ss-btn.incorrect {
+    background: rgba(233, 30, 99, 0.2);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.ss-btn:disabled {
+    cursor: default;
+}
+
+.ss-score {
+    text-align: center;
+    font-weight: 700;
+    color: var(--primary);
+    margin-top: 10px;
+}
+
+/* Summary Box */
+.summary-box {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.key-points {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.key-points h4 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.key-points ul {
+    padding-left: 20px;
+}
+
+.key-points ul li {
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+}
+
+/* Congrats Box */
+.congrats-box {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+    border-radius: var(--radius-lg);
+}
+
+.congrats-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.congrats-box h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Summary Checklist */
+.summary-checklist {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.check-icon {
+    font-size: 20px;
+}
+
+/* Plan Template */
+.plan-template {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.plan-day {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+}
+
+.plan-day h4 {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.plan-input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.plan-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Badge Earned */
+.badge-earned {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+    border-radius: var(--radius-lg);
+}
+
+.badge-icon-large {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.badge-earned h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Next Steps */
+.next-steps {
+    text-align: center;
+    padding: 30px;
+}
+
+.next-steps p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.btn-large {
+    padding: 18px 40px;
+    font-size: 1.1rem;
+}
+
+.btn-icon {
+    margin-right: 10px;
+    font-size: 1.3rem;
+}
+
+/* Lesson Footer */
+.lesson-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid var(--border);
+    gap: 15px;
+}
+
+.lesson-footer .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .training-page {
+        grid-template-columns: 1fr;
+    }
+
+    .training-sidebar {
+        position: static;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .lessons-nav {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+
+    .lesson-nav-item {
+        min-width: 150px;
+    }
+
+    .training-main {
+        padding: 20px;
+    }
+
+    .lesson-footer {
+        flex-direction: column;
+    }
+
+    .lesson-footer .btn {
+        width: 100%;
+    }
+
+    .match-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .match-options {
+        width: 100%;
+    }
+
+    .es-item,
+    .pos-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .es-choices,
+    .pos-choices,
+    .ss-choices {
+        width: 100%;
+    }
+
+    .smart-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .stress-map {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-template {
+        grid-template-columns: 1fr;
+    }
+}

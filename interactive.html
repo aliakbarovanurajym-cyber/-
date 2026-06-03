@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивті тапсырмалар - Жеткіншек жасында қарым-қатынас мәдениеті</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">ПсихоКеңес</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="theory.html">Теория</a></li>
+                <li><a href="trainings.html">Тренингтер</a></li>
+                <li><a href="practical.html">Практика</a></li>
+                <li><a href="interactive.html" class="active">Интерактив</a></li>
+                <li><a href="resources.html">Ресурстар</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Интерактивті тапсырмалар</h1>
+            <p class="page-subtitle">Тесттер, сценарийлер, ойындар және интерактивті жаттығулар</p>
+        </div>
+    </section>
+
+    <!-- Interactive Tasks -->
+    <section class="interactive-tasks">
+        <div class="container">
+
+            <!-- Test 1: Communication Style -->
+            <div class="interactive-card" id="test1">
+                <div class="interactive-header">
+                    <div class="interactive-icon">📝</div>
+                    <h2>Тест: Қарым-қатынас стилі</h2>
+                    <p class="interactive-subtitle">Сенің қарым-қатынас стиліңді анықтау</p>
+                </div>
+                <div class="interactive-body">
+                    <div class="quiz-container">
+                        <div class="quiz-question" data-question="1">
+                            <h3>Сұрақ 1/10</h3>
+                            <p class="question-text">Досың сенің заттарыңды рұқсатсыз алғанда сен не істейсің?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="a">
+                                    <span class="option-text">Үндемей, өзіңе сенімсіздік сезінесің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="b">
+                                    <span class="option-text">Ашуланып, айқайлап, кінәлайсың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="c">
+                                    <span class="option-text">Сыпайы түрде, бірақ тікелей айтасың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q1" value="d">
+                                    <span class="option-text">Ештеңе айтпай, бірақ көңілің қалғанын білдіресің</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="2" style="display:none;">
+                            <h3>Сұрақ 2/10</h3>
+                            <p class="question-text">Жаңа топқа кіргенде сен өзіңді қалай сезінесің?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="a">
+                                    <span class="option-text">Қорқасың, сөйлесуден қашасың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="b">
+                                    <span class="option-text">Барлығын басқаруға тырысып, көшбасшы боласың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="c">
+                                    <span class="option-text">Табиғи түрде, өзіңді еркін ұстайсың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q2" value="d">
+                                    <span class="option-text">Бейтарапсың, тек қажет болғанда сөйлесесің</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="3" style="display:none;">
+                            <h3>Сұрақ 3/10</h3>
+                            <p class="question-text">Конфликт кезінде сенің негізгі реакцияң қандай?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="a">
+                                    <span class="option-text">Кетіп қаласың, дауласқың келмейді</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="b">
+                                    <span class="option-text">Шабуылдайсың, дұрыс екеніңді дәлелдеуге тырысып</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="c">
+                                    <span class="option-text">Тыңдап, ортақ шешім іздейсің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q3" value="d">
+                                    <span class="option-text">Ештеңе айтпай, іштей уайымдайсың</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="4" style="display:none;">
+                            <h3>Сұрақ 4/10</h3>
+                            <p class="question-text">Біреу сенің пікіріңді сынағанда сен не істейсің?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q4" value="a">
+                                    <span class="option-text">Кешірім сұрап, өзіңді кінәлайсың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q4" value="b">
+                                    <span class="option-text">Қорғанып, кері шабуыл жасайсың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q4" value="c">
+                                    <span class="option-text">Тыңдап, конструктивті түрде жауап бересің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q4" value="d">
+                                    <span class="option-text">Үндемей, бірақ көңілің қалғанын білдіресің</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="5" style="display:none;">
+                            <h3>Сұрақ 5/10</h3>
+                            <p class="question-text">Сенің ойыңша, жақсы қарым-қатынастың ең маңызды элементі не?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q5" value="a">
+                                    <span class="option-text">Басқалардың қалауын орындау</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q5" value="b">
+                                    <span class="option-text">Өз пікіріңді басқаларға қабылдату</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q5" value="c">
+                                    <span class="option-text">Өзара түсіністік пен сыйластық</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q5" value="d">
+                                    <span class="option-text">Көп сөйлемеу, проблемалардан аулақ болу</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="6" style="display:none;">
+                            <h3>Сұрақ 6/10</h3>
+                            <p class="question-text">Қиын жағдайда достарыңа көмек сұрағанда сен не істейсің?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q6" value="a">
+                                    <span class="option-text">Көмек сұрамайсың, өзің шешесің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q6" value="b">
+                                    <span class="option-text">Көмекті талап етіп, міндеттейсің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q6" value="c">
+                                    <span class="option-text">Сыпайы түрде көмек сұрайсың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q6" value="d">
+                                    <span class="option-text">Көмек сұрайсың, бірақ кінәлі сезінесің</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="7" style="display:none;">
+                            <h3>Сұрақ 7/10</h3>
+                            <p class="question-text">Сенің достарың сені мазақ еткенде сен не істейсің?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q7" value="a">
+                                    <span class="option-text">Үндемей, өзіңді жаман сезінесің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q7" value="b">
+                                    <span class="option-text">Ашуланып, кері мазақ етесің</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q7" value="c">
+                                    <span class="option-text">Сыпайы түрде, бірақ тікелей айтасың</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q7" value="d">
+                                    <span class="option-text">Күлесің, бірақ іштей ренжісің</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="8" style="display:none;">
+                            <h3>Сұрақ 8/10</h3>
+                            <p class="question-text">Сенің ойыңша, қарым-қатынастағы ең қиын нәрсе не?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q8" value="a">
+                                    <span class="option-text">Өз пікіріңді айту</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q8" value="b">
+                                    <span class="option-text">Басқалардың пікірін қабылдау</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q8" value="c">
+                                    <span class="option-text">Ештеңе қиын емес, барлығын шешуге болады</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q8" value="d">
+                                    <span class="option-text">Конфликттерден аулақ болу</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="9" style="display:none;">
+                            <h3>Сұрақ 9/10</h3>
+                            <p class="question-text">Сен жаңа адамдармен танысуды қалайсың?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q9" value="a">
+                                    <span class="option-text">Қиын, көп уақыт кетеді</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q9" value="b">
+                                    <span class="option-text">Оңай, бірақ мен басқарамын</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q9" value="c">
+                                    <span class="option-text">Табиғи түрде, ешқандай қиындық жоқ</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q9" value="d">
+                                    <span class="option-text">Қажет болғанда ғана танысамын</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-question" data-question="10" style="display:none;">
+                            <h3>Сұрақ 10/10</h3>
+                            <p class="question-text">Сенің ойыңша, сенің ең күшті жағың қандай?</p>
+                            <div class="quiz-options">
+                                <label class="quiz-option">
+                                    <input type="radio" name="q10" value="a">
+                                    <span class="option-text">Басқалардың қалауын түсіну</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q10" value="b">
+                                    <span class="option-text">Өз пікіріңді қорғау</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q10" value="c">
+                                    <span class="option-text">Екі жақты да тыңдау және түсіну</span>
+                                </label>
+                                <label class="quiz-option">
+                                    <input type="radio" name="q10" value="d">
+                                    <span class="option-text">Бейтараптық сақтау</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="quiz-results" style="display:none;">
+                            <h3>Сенің нәтижең</h3>
+                            <div class="result-card">
+                                <div class="result-icon" id="result-icon">🎯</div>
+                                <h4 id="result-title">Қарым-қатынас стилі</h4>
+                                <p id="result-description">Нәтиже...</p>
+                                <div class="result-advice">
+                                    <h5>Кеңестер:</h5>
+                                    <ul id="result-advice"></ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="quiz-navigation">
+                            <button class="btn btn-secondary" id="prev-btn" style="display:none;">Алдыңғы</button>
+                            <button class="btn btn-primary" id="next-btn">Келесі</button>
+                            <button class="btn btn-primary" id="finish-btn" style="display:none;">Аяқтау</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- True/False Game -->
+            <div class="interactive-card" id="truefalse">
+                <div class="interactive-header">
+                    <div class="interactive-icon">✅❌</div>
+                    <h2>Ақиқат / Жалған</h2>
+                    <p class="interactive-subtitle">Қарым-қатынас мәдениеті туралы пікірлерді тексер</p>
+                </div>
+                <div class="interactive-body">
+                    <div class="truefalse-container">
+                        <div class="tf-question" data-tf="1">
+                            <h3>Сұрақ 1/10</h3>
+                            <p class="tf-text">"Активті тыңдау" дегеніміз - сөйлеушіні бөліп көрсету.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="false">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="false">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="2" style="display:none;">
+                            <h3>Сұрақ 2/10</h3>
+                            <p class="tf-text">"Мен" хабарлары айыптаудан аулақ болуға көмектеседі.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="true">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="true">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="3" style="display:none;">
+                            <h3>Сұрақ 3/10</h3>
+                            <p class="tf-text">Конфликт әрқашан жаман нәрсе және одан аулақ болу керек.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="false">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="false">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="4" style="display:none;">
+                            <h3>Сұрақ 4/10</h3>
+                            <p class="tf-text">Эмпатия - бұл басқа адамның сезімін түсіну қабілеті.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="true">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="true">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="5" style="display:none;">
+                            <h3>Сұрақ 5/10</h3>
+                            <p class="tf-text">Невербалды қарым-қатынас тек мимикадан тұрады.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="false">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="false">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="6" style="display:none;">
+                            <h3>Сұрақ 6/10</h3>
+                            <p class="tf-text">Сенімді қарым-қатынас адалдықсыз құрыла алмайды.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="true">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="true">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="7" style="display:none;">
+                            <h3>Сұрақ 7/10</h3>
+                            <p class="tf-text">Стресті басқару тек релаксациядан тұрады.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="false">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="false">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="8" style="display:none;">
+                            <h3>Сұрақ 8/10</h3>
+                            <p class="tf-text">Өзін-өзі бағалау - бұл өзіңді қабылдау қабілеті.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="true">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="true">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="9" style="display:none;">
+                            <h3>Сұрақ 9/10</h3>
+                            <p class="tf-text">Кибербуллинг - бұл тек онлайн ойындарда болатын нәрсе.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="false">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="false">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-question" data-tf="10" style="display:none;">
+                            <h3>Сұрақ 10/10</h3>
+                            <p class="tf-text">Позитивті ойлау ментальды денсаулықты жақсартады.</p>
+                            <div class="tf-buttons">
+                                <button class="tf-btn tf-true" data-answer="true">Ақиқат</button>
+                                <button class="tf-btn tf-false" data-answer="true">Жалған</button>
+                            </div>
+                            <div class="tf-feedback"></div>
+                        </div>
+                        <div class="tf-results" style="display:none;">
+                            <h3>Нәтиже</h3>
+                            <div class="tf-score">
+                                <span id="tf-correct">0</span> / 10 дұрыс
+                            </div>
+                            <div class="tf-message" id="tf-message"></div>
+                        </div>
+                        <div class="tf-navigation">
+                            <button class="btn btn-primary" id="tf-next-btn">Келесі сұрақ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Matching Game -->
+            <div class="interactive-card" id="matching">
+                <div class="interactive-header">
+                    <div class="interactive-icon">🔗</div>
+                    <h2>Сәйкестендіру</h2>
+                    <p class="interactive-subtitle">Терминдерді анықтамаларымен сәйкестендір</p>
+                </div>
+                <div class="interactive-body">
+                    <div class="matching-container">
+                        <div class="matching-instructions">
+                            <p>Сол жақтағы терминдерді оң жақтағы анықтамаларымен сәйкестендір. Терминді басып, содан кейін сәйкес анықтаманы басыңыз.</p>
+                        </div>
+                        <div class="matching-game">
+                            <div class="matching-column terms-column">
+                                <h4>Терминдер</h4>
+                                <div class="matching-item" data-match="1">Активті тыңдау</div>
+                                <div class="matching-item" data-match="2">Эмпатия</div>
+                                <div class="matching-item" data-match="3">"Мен" хабары</div>
+                                <div class="matching-item" data-match="4">Конфликт</div>
+                                <div class="matching-item" data-match="5">Невербалды қарым-қатынас</div>
+                                <div class="matching-item" data-match="6">Кибербуллинг</div>
+                                <div class="matching-item" data-match="7">Стресс</div>
+                                <div class="matching-item" data-match="8">Өзін-өзі бағалау</div>
+                            </div>
+                            <div class="matching-column defs-column">
+                                <h4>Анықтамалар</h4>
+                                <div class="matching-item" data-match="4">Екі немесе одан да көп адамдар арасындағы пікір қайшылығы</div>
+                                <div class="matching-item" data-match="7">Дене мен психиканың шамадан тыс талаптарға жауабы</div>
+                                <div class="matching-item" data-match="2">Басқа адамның сезімін түсіну қабілеті</div>
+                                <div class="matching-item" data-match="5">Сөзсіз қарым-қатынас (мимика, қимыл, поза)</div>
+                                <div class="matching-item" data-match="1">Сөйлеушіні толық түсінуге бағытталған тыңдау</div>
+                                <div class="matching-item" data-match="8">Өзіңді қабылдау және бағалау қабілеті</div>
+                                <div class="matching-item" data-match="3">"Мен сезінемін..." форматындағы хабар</div>
+                                <div class="matching-item" data-match="6">Онлайн кеңістіктегі қысым және мазақ</div>
+                            </div>
+                        </div>
+                        <div class="matching-score">
+                            <span id="matching-correct">0</span> / 8 дұрыс
+                        </div>
+                        <div class="matching-message" id="matching-message"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fill in the Blanks -->
+            <div class="interactive-card" id="fillblanks">
+                <div class="interactive-header">
+                    <div class="interactive-icon">✏️</div>
+                    <h2>Бос орынды толтыру</h2>
+                    <p class="interactive-subtitle">Сөйлемдердегі бос орындарды дұрыс сөздермен толтыр</p>
+                </div>
+                <div class="interactive-body">
+                    <div class="fillblanks-container">
+                        <div class="fb-question">
+                            <p>1. Активті тыңдаудың негізгі элементі - бұл <input type="text" class="fb-input" data-answer="көзқарыс">, <input type="text" class="fb-input" data-answer="парафраз"> және <input type="text" class="fb-input" data-answer="рефлексия">.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>2. Эмпатия - бұл басқа адамның <input type="text" class="fb-input" data-answer="сезімін"> түсіну қабілеті.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>3. "Мен" хабарлары <input type="text" class="fb-input" data-answer="айыптаудан"> аулақ болуға көмектеседі.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>4. Конфликтті шешудің win-win тәсілі <input type="text" class="fb-input" data-answer="екі"> жаққа да тиімді шешім табуды білдіреді.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>5. Невербалды қарым-қатынасқа <input type="text" class="fb-input" data-answer="мимика">, <input type="text" class="fb-input" data-answer="қимыл"> және <input type="text" class="fb-input" data-answer="поза"> жатады.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>6. Стресті басқару техникаларына <input type="text" class="fb-input" data-answer="тыныс"> алу жаттығулары, <input type="text" class="fb-input" data-answer="медитация"> және <input type="text" class="fb-input" data-answer="физикалық"> жаттығулар жатады.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>7. Сенімді қарым-қатынастың негізгі элементі - бұл <input type="text" class="fb-input" data-answer="адалдық">.</p>
+                        </div>
+                        <div class="fb-question">
+                            <p>8. Жеткіншек кезеңінде қарым-қатынас мәдениеті <input type="text" class="fb-input" data-answer="ментальды"> денсаулыққа әсер етеді.</p>
+                        </div>
+                        <button class="btn btn-primary" id="check-fb">Тексеру</button>
+                        <div class="fb-results" id="fb-results"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scenario Game -->
+            <div class="interactive-card" id="scenario">
+                <div class="interactive-header">
+                    <div class="interactive-icon">🎭</div>
+                    <h2>Сценарийлер</h2>
+                    <p class="interactive-subtitle">Қиын жағдайларды шешу</p>
+                </div>
+                <div class="interactive-body">
+                    <div class="scenario-container">
+                        <div class="scenario-card" data-scenario="1">
+                            <h3>Сценарий 1</h3>
+                            <div class="scenario-text">
+                                <p><strong>Жағдай:</strong> Сенің ең жақын досың сенің құпияңды басқа адамға айтып қойған. Енді бүкіл сынып біледі. Сен не істейсің?</p>
+                            </div>
+                            <div class="scenario-options">
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>А) Үндемей, достықты үзу</h4>
+                                    <p class="option-feedback">Бұл пассивті стиль. Проблеманы шешуге тырысу керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>Б) Ашуланып, достықты кінәлау</h4>
+                                    <p class="option-feedback">Бұл агрессивті стиль. Конструктивті шешім табу керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="true">
+                                    <h4>В) Досыңмен сөйлесіп, өз сезіміңді айту</h4>
+                                    <p class="option-feedback">Дұрыс! "Мен" хабарларын қолданып, ашық сөйлесу керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>Г) Басқа достарға шағымдану</h4>
+                                    <p class="option-feedback">Бұл проблеманы ушықтырады. Тікелей сөйлесу керек.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scenario-card" data-scenario="2" style="display:none;">
+                            <h3>Сценарий 2</h3>
+                            <div class="scenario-text">
+                                <p><strong>Жағдай:</strong> Сыныптастарың сені бір іске қысым жасап жатыр, бірақ сен бұны қаламайсың. Сен не істейсің?</p>
+                            </div>
+                            <div class="scenario-options">
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>А) Істей беру, біреуді ренжіткім келмейді</h4>
+                                    <p class="option-feedback">Бұл пассивті стиль. Өз шекараларыңды қорғау керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>Б) Ашуланып, барлығын кетіру</h4>
+                                    <p class="option-feedback">Бұл агрессивті стиль. Сыпайы түрде "жоқ" деп айту керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="true">
+                                    <h4>В) Сыпайы түрде, бірақ тікелей "жоқ" деп айту</h4>
+                                    <p class="option-feedback">Дұрыс! Өз шекараларыңды құрметпен қорғау керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>Г) Мұғалімге шағымдану</h4>
+                                    <p class="option-feedback">Бұл ең соңғы шара. Алдымен өзің шешуге тырысу керек.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scenario-card" data-scenario="3" style="display:none;">
+                            <h3>Сценарий 3</h3>
+                            <div class="scenario-text">
+                                <p><strong>Жағдай:</strong> Сенің ата-анаң сенің телефоныңды шектегенді қалайды, себебі сабақ үлгерімің төмендеп кеткен. Сен бұны әділетсіздік деп есептейсің. Сен не істейсің?</p>
+                            </div>
+                            <div class="scenario-options">
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>А) Ашуланып, есік slam жасап кету</h4>
+                                    <p class="option-feedback">Бұл агрессивті стиль. Диалог керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>Б) Үндемей, телефонды жасырын қолдану</h4>
+                                    <p class="option-feedback">Бұл пассивті стиль. Адалдық керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="true">
+                                    <h4>В) Ата-анаңмен сөйлесіп, компромисс табу</h4>
+                                    <p class="option-feedback">Дұрыс! "Мен" хабарларын қолданып, ортақ шешім іздеу керек.</p>
+                                </div>
+                                <div class="scenario-option" data-correct="false">
+                                    <h4>Г">Басқа туыстарыңа шағымдану</h4>
+                                    <p class="option-feedback">Бұл проблеманы ушықтырады. Тікелей сөйлесу керек.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scenario-navigation">
+                            <button class="btn btn-primary" id="scenario-next">Келесі сценарий</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🧠</span>
+                    <span class="logo-text">ПсихоКеңес</span>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Басты бет</a>
+                    <a href="theory.html">Теория</a>
+                    <a href="trainings.html">Тренингтер</a>
+                    <a href="practical.html">Практика</a>
+                    <a href="interactive.html">Интерактив</a>
+                    <a href="resources.html">Ресурстар</a>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2026 ПсихоКеңес. Барлық құқықтар қорғалған.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
